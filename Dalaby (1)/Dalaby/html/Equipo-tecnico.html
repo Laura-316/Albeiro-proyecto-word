@@ -1,0 +1,591 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+    
+<head>     
+    <meta charset="UTF-8"> <!-- Codificación de caracteres en UTF-8 -->    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptación a dispositivos móviles -->    
+    <title>Gestión de Clientes - Dalaby</title> <!-- Título en la pestaña del navegador -->    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"> <!-- Librería de iconos Font Awesome -->    
+    <link rel="stylesheet" href="../css/Equipo.tecnico.css"> <!-- Archivo CSS externo --> 
+    <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet"> <!--FUENTE EN CURSIVA QUE DICE DALABY-->
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700;1,800;1,900&display=swap" rel="stylesheet"> <!--FUENTE DE LOS LÑINKEABLES-->
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC:wght@400..700&display=swap" rel="stylesheet"><!--FUENTE DE EL SLOGAN-->
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet"><!--FUENTE DE EÑ H1 -->
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+</head> 
+
+
+<body>     
+    <!-- ===================== ENCABEZADO PRINCIPAL ===================== -->
+    <header class="encabezado-principal"> 
+        <!-- Logo de la empresa -->       
+        <div class="logo">             
+            <div class="logo-imagen"></div> <!-- Aquí iría la imagen/logo -->            
+            <span class="texto-logo">Dalaby</span>         
+        </div>  
+
+        <!-- Menú de navegación principal -->      
+        <nav class="enlaces-navegacion">             
+            <a href="#">Inicio</a>             
+            <a href="#">Servicios</a>             
+            <a href="#">Nosotros</a>             
+            <a href="#">Contacto</a>                     
+            <a href="#">Administración</a>         
+        </nav>  
+  
+    </header>     
+
+    <!-- ===================== ENCABEZADO DEL PANEL ===================== -->
+    <div class="encabezado-panel">         
+        <div class="contenido-panel">             
+
+            <!-- Identificación del panel de administración --> 
+            <div class="centro-administracion">                 
+                <i class="fas fa-user-tie"></i>                 
+                <span>Centro de Administración</span>             
+            </div>  
+
+            <!-- Título y subtítulo del panel -->           
+            <h1 class="titulo-panel">Panel de Control Ejecutivo</h1>             
+            <p class="subtitulo-panel">Gestiona todos los aspectos de tu empresa desde un solo lugar. Control total de operaciones, clientes y proyectos.</p>  
+
+            <!-- Información del usuario logueado -->           
+            <div class="info-usuario">                 
+                <div>                     
+                    <span class="nombre-usuario">Habbleybdy Castrillón</span><br>                     
+                    <span class="rol-usuario">Administradora General</span>                 
+                </div>                 
+                <div class="info-version">                     
+                    <span class="nombre-usuario">Dashboard V2.0</span><br>                     
+                    <span class="rol-usuario">Sistema Actualizado</span>                 
+                </div>             
+            </div>         
+        </div>     
+    </div>     
+
+    <!-- ===================== NAVEGACIÓN LATERAL DEL PANEL ===================== -->
+    <div class="contenedor-nav-panel">         
+        <nav class="nav-panel">             
+            <a href="Panel-inicio.html" class="item-nav">                 
+                <i class="fas fa-home"></i> Panel Principal             
+            </a>             
+            <a href="gestion-clientes.html" class="item-nav">                 
+                <i class="fas fa-users"></i> Gestión de Clientes             
+            </a>             
+            <a href="Equipo-tecnico.html" class="item-nav activo">                 
+                <i class="fas fa-user-friends"></i> Equipo Técnico             
+            </a>             
+            <a href="control-proyectos.html" class="item-nav">                 
+                <i class="fas fa-project-diagram"></i> Control de Proyectos             
+            </a>             
+            <a href="analisis-reportes.html" class="item-nav">                 
+                <i class="fas fa-chart-bar"></i> Análisis y Reportes             
+            </a>             
+            <a href="configuracion.html" class="item-nav">                 
+                <i class="fas fa-cogs"></i> Configuración             
+            </a>         
+        </nav>     
+    </div>     
+
+    <main class="seccion-principal">
+            
+            <section class="section-gestion">
+                <div class="cabecera-principal">
+                    <div>
+                        <h2 class="titulo-gestor">Gestión de Técnicos</h2>
+                        <p class="subtitulo-gestor">Un vistazo rápido al equipo</p>
+                    </div>
+                    <a href="#" class="btn-nuevo-tecnico">
+                        <i class="fas fa-plus"></i> Nuevo Técnico
+                    </a>
+                </div>
+                <div class="panel-contenedor">
+                    <div class="tarjeta-indicadores">
+                        <div class="info-indicadores">
+                            <span class="numero-indicadores">4</span>
+                            <p class="nombre-indicadores">Técnicos Activos</p>
+                        </div>
+                        <div class="icono-indicadores" style="background-color: #2e23158f;">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-indicadores">
+                        <div class="info-indicadores">
+                            <span class="numero-indicadores">3</span>
+                            <p class="nombre-indicadores">Disponibles</p>
+                        </div>
+                        <div class="icono-indicadores" style="background-color: #2e231583;">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-indicadores">
+                        <div class="info-indicadores">
+                            <span class="numero-indicadores">11</span>
+                            <p class="nombre-indicadores">Trabajos Activos</p>
+                        </div>
+                        <div class="icono-indicadores" style="background-color: #2e231591;">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-indicadores">
+                        <div class="info-indicadores">
+                            <span class="numero-indicadores">4.8</span>
+                            <p class="nombre-indicadores">Rating Promedio</p>
+                        </div>
+                        <div class="icono-indicadores" style="background-color: #2e231580;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section-lista-tecnicos"> 
+               
+                <div class="tecnico-card-wrapper">
+
+                    <div class="tarjeta-tecnico">
+                        
+                        <div class="tecnico-perfil">
+                            <div class="tecnico-avatar" style="background-color: #5d83a1;">
+                                <span>ICR</span>
+                            </div>
+                            <div class="tecnico-detalles">
+                                <div class="tecnico-identidad">
+                                    <h3 class="tecnico-nombre">Ing. Carlos Ruiz</h3>
+                                    <span class="tecnico-estado activo">Activo</span>
+                                    <span class="tecnico-estado disponible">Disponible</span>
+                                </div>
+                                <p class="tecnico-cargo">Sistemas de Recolección de Aguas</p>
+                                <p class="tecnico-experiencia">8 años de experiencia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-metricas">
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Asignaciones Actuales</span>
+                                <span class="metrica-valor">3</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Carga de Trabajo</span>
+                                <div class="barra-progreso-contenedor">
+                                    <div class="barra-progreso" style="width: 75%;"></div>
+                                    <span class="porcentaje-progreso">75%</span>
+                                </div>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Última Actividad</span>
+                                <span class="metrica-valor">2024-01-30 14:30</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Fecha Ingreso</span>
+                                <span class="metrica-valor">2020-03-15</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-rating-acciones">
+                            <div class="tecnico-rating">
+                                <div class="rating-estrellas">
+                                    <i class="fas fa-star"></i> 4.8
+                                </div>
+                                <p class="rating-info">45 trabajos</p>
+                            </div>
+                            <div class="tecnico-opciones">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </div>
+                        </div>
+                    </div> <div class="tecnico-detalle-panel oculto">
+                        <div class="detalle-panel-contenido">
+
+                            <div class="detalle-columna-izquierda">
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Información Personal</h4>
+                                    <p><strong>Email:</strong> carlos.ruiz@dalaby.com</p>
+                                    <p><strong>Teléfono:</strong> +57 310 123 4567</p>
+                                    <p><strong>Certificación:</strong> Ingeniero Civil - Especialista en hidráulica</p>
+                                </div>
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Habilidades</h4>
+                                    <div class="habilidades-contenedor">
+                                        <span class="habilidad-tag">Instalación</span>
+                                        <span class="habilidad-tag">Mantenimiento</span>
+                                        <span class="habilidad-tag">Reparación</span>
+                                        <span class="habilidad-tag">Inspección</span>
+                                    </div>
+                                </div>
+                                <div class="detalle-botones">
+                                    <a href="#" class="btn-detalle">Asignar Trabajo</a>
+                                    <a href="#" class="btn-detalle">Ver Calendario</a>
+                                    <a href="#" class="btn-detalle">Historial Completo</a>
+                                    <a href="#" class="btn-detalle">Editar Perfil</a>
+                                </div>
+                            </div>
+
+                            <div class="detalle-columna-derecha">
+                                <h4 class="detalle-titulo">Trabajos Recientes</h4>
+                                <div class="trabajos-contenedor">
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Empresa ABC</p>
+                                            <span class="trabajo-fecha">Mantenimiento - 2024-11-20</span>
+                                        </div>
+                                        <div class="trabajo-estado completado">Completado</div>
+                                    </div>
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Fábrica XYZ</p>
+                                            <span class="trabajo-fecha">Inspección - 2024-11-18</span>
+                                        </div>
+                                        <div class="trabajo-estado en-progreso">En Progreso</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+                   
+                
+                <div class="tecnico-card-wrapper">
+
+                    <div class="tarjeta-tecnico">
+                        
+                        <div class="tecnico-perfil">
+                            <div class="tecnico-avatardo" style="background-color: #b38c69b6;">
+                                <span> IMG </span>
+                            </div>
+                            <div class="tecnico-detalles">
+                                <div class="tecnico-identidad">
+                                    <h3 class="tecnico-nombre">Ing. María González</h3>
+                                    <span class="tecnico-estado activo">Activo</span>
+                                    <span class="tecnico-estado ocupado">Ocupado</span>
+                                </div>
+                                <p class="tecnico-cargo">Sistemas de Drenaje Industrial</p>
+                                <p class="tecnico-experiencia">6 años de experiencia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-metricas">
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Asignaciones Actuales</span>
+                                <span class="metrica-valor">5</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Carga de Trabajo</span>
+                                <div class="barra-progreso-contenedor">
+                                    <div class="barra-progreso " style="width: 100%;"></div>
+                                    <span class="porcentaje-progreso">100%</span>
+                                </div>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Última Actividad</span>
+                                <span class="metrica-valor">2025-11-20 16:15</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Fecha Ingreso</span>
+                                <span class="metrica-valor">2021-07-10</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-rating-acciones">
+                            <div class="tecnico-rating">
+                                <div class="rating-estrellas">
+                                    <i class="fas fa-star"></i> 4.8
+                                </div>
+                                <p class="rating-info">38 trabajos</p>
+                            </div>
+                            <div class="tecnico-opciones">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </div>
+                        </div>
+                    </div> <div class="tecnico-detalle-panel oculto">
+                        <div class="detalle-panel-contenido">
+
+                            <div class="detalle-columna-izquierda">
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Información Personal</h4>
+                                    <p><strong>Email:</strong>maria.gonzalez@dalaby.com</p>
+                                    <p><strong>Teléfono:</strong> +57 320 987 6543</p>
+                                    <p><strong>Certificación:</strong> Ingeniera Ambiental - Especialista en Tratamiento</p>
+                                </div>
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Habilidades</h4>
+                                    <div class="habilidades-contenedor">
+                                        <span class="habilidad-tag">Instalación</span>
+                                        <span class="habilidad-tag">Mantenimiento</span>
+                                        <span class="habilidad-tag">Análisis de Calidad</span>
+                                        <span class="habilidad-tag">Diseño</span>
+                                    </div>
+                                </div>
+                                <div class="detalle-botones">
+                                    <a href="#" class="btn-detalle">Asignar Trabajo</a>
+                                    <a href="#" class="btn-detalle">Ver Calendario</a>
+                                    <a href="#" class="btn-detalle">Historial Completo</a>
+                                    <a href="#" class="btn-detalle">Editar Perfil</a>
+                                </div>
+                            </div>
+
+                            <div class="detalle-columna-derecha">
+                                <h4 class="detalle-titulo">Trabajos Recientes</h4>
+                                <div class="trabajos-contenedor">
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Industrias GHI</p>
+                                            <span class="trabajo-fecha">Mantenimiento - 2024-11-17</span>
+                                        </div>
+                                        <div class="trabajo-estado completado">Completado</div>
+                                    </div>
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Corporación DEF</p>
+                                            <span class="trabajo-fecha">Instalación - 2024-11-19</span>
+                                        </div>
+                                        <div class="trabajo-estado en-progreso">En Progreso</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+
+
+                 <div class="tecnico-card-wrapper">
+
+                    <div class="tarjeta-tecnico">
+                        
+                        <div class="tecnico-perfil">
+                            <div class="tecnico-avatar" style="background-color: #643c3c73;">
+                                <span>ILH</span>
+                            </div>
+                            <div class="tecnico-detalles">
+                                <div class="tecnico-identidad">
+                                    <h3 class="tecnico-nombre">Ing. Luis Herrera</h3>
+                                    <span class="tecnico-estado activo">Activo</span>
+                                    <span class="tecnico-estado disponible">Disponible</span>
+                                </div>
+                                <p class="tecnico-cargo">Mantenimiento Correctivo</p>
+                                <p class="tecnico-experiencia">12 años de experiencia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-metricas">
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Asignaciones Actuales</span>
+                                <span class="metrica-valor">2</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Carga de Trabajo</span>
+                                <div class="barra-progreso-contenedor">
+                                    <div class="barra-progreso" style="width: 40%;"></div>
+                                    <span class="porcentaje-progreso">40%</span>
+                                </div>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Última Actividad</span>
+                                <span class="metrica-valor">2024-11-20 10:45</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Fecha Ingreso</span>
+                                <span class="metrica-valor">2018-01-20</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-rating-acciones">
+                            <div class="tecnico-rating">
+                                <div class="rating-estrellas">
+                                    <i class="fas fa-star"></i> 4.9
+                                </div>
+                                <p class="rating-info">67 trabajos</p>
+                            </div>
+                            <div class="tecnico-opciones">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </div>
+                        </div>
+                    </div> <div class="tecnico-detalle-panel oculto">
+                        <div class="detalle-panel-contenido">
+
+                            <div class="detalle-columna-izquierda">
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Información Personal</h4>
+                                    <p><strong>Email:</strong> luis.herrera@dalaby.com/p>
+                                    <p><strong>Teléfono:</strong> +57 350 456 7890</p>
+                                    <p><strong>Certificación:</strong> Ingeniero Mecánico - Especialista en Bombas</p>
+                                </div>
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Habilidades</h4>
+                                    <div class="habilidades-contenedor">
+                                        <span class="habilidad-tag">Instalación</span>
+                                        <span class="habilidad-tag">Mantenimiento</span>
+                                        <span class="habilidad-tag">Soldadura</span>
+                                        <span class="habilidad-tag">Mecanica</span>
+                                    </div>
+                                </div>
+                                <div class="detalle-botones">
+                                    <a href="#" class="btn-detalle">Asignar Trabajo</a>
+                                    <a href="#" class="btn-detalle">Ver Calendario</a>
+                                    <a href="#" class="btn-detalle">Historial Completo</a>
+                                    <a href="#" class="btn-detalle">Editar Perfil</a>
+                                </div>
+                            </div>
+
+                            <div class="detalle-columna-derecha">
+                                <h4 class="detalle-titulo">Trabajos Recientes</h4>
+                                <div class="trabajos-contenedor">
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Empresa ABC</p>
+                                            <span class="trabajo-fecha">Reparación - 2024-11-19</span>
+                                        </div>
+                                        <div class="trabajo-estado completado">Completado</div>
+                                    </div>
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Fábrica JKL</p>
+                                            <span class="trabajo-fecha">Mantenimiento - 2024-11-16</span>
+                                        </div>
+                                        <div class="trabajo-estado completado">Completado</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+
+
+                 <div class="tecnico-card-wrapper">
+
+                    <div class="tarjeta-tecnico">
+                        
+                        <div class="tecnico-perfil">
+                            <div class="tecnico-avatarcu" style="background-color: #3c2744b6;">
+                                <span>IAR</span>
+                            </div>
+                            <div class="tecnico-detalles">
+                                <div class="tecnico-identidad">
+                                    <h3 class="tecnico-nombre">Ing. Ana Sofía Ramírez </h3>
+                                    <span class="tecnico-estado activo">Activo</span>
+                                    <span class="tecnico-estado disponible">Disponible</span>
+                                </div>
+                                <p class="tecnico-cargo">Automatización y Control</p>
+                                <p class="tecnico-experiencia">4 años de experiencia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-metricas">
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Asignaciones Actuales</span>
+                                <span class="metrica-valor">1</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Carga de Trabajo</span>
+                                <div class="barra-progreso-contenedor">
+                                    <div class="barra-progreso" style="width: 30%;"></div>
+                                    <span class="porcentaje-progreso">20%</span>
+                                </div>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Última Actividad</span>
+                                <span class="metrica-valor">2024-11-20 09:20</span>
+                            </div>
+                            <div class="metrica-item">
+                                <span class="metrica-titulo">Fecha Ingreso</span>
+                                <span class="metrica-valor">2022-09-05</span>
+                                
+                            </div>
+                        </div>
+                        
+                        <div class="tecnico-rating-acciones">
+                            <div class="tecnico-rating">
+                                <div class="rating-estrellas">
+                                    <i class="fas fa-star"></i> 4.7
+                                </div>
+                                <p class="rating-info">22 trabajos</p>
+                            </div>
+                            <div class="tecnico-opciones">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </div>
+                        </div>
+                    </div> <div class="tecnico-detalle-panel oculto">
+                        <div class="detalle-panel-contenido">
+
+                            <div class="detalle-columna-izquierda">
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Información Personal</h4>
+                                    <p><strong>Email:</strong> ana.ramirez@dalaby.com</p>
+                                    <p><strong>Teléfono:</strong>+57 300 789 0123</p>
+                                    <p><strong>Certificación:</strong> Ingeniera Electrónica - Especialista en Automatización</p>
+                                </div>
+                                <div class="info-seccion">
+                                    <h4 class="detalle-titulo">Habilidades</h4>
+                                    <div class="habilidades-contenedor">
+                                        <span class="habilidad-tag">Automatización</span>
+                                        <span class="habilidad-tag">Sensores</span>
+                                        <span class="habilidad-tag">Programacion</span>
+                                        <span class="habilidad-tag">Monitoreo</span>
+                                    </div>
+                                </div>
+                                <div class="detalle-botones">
+                                    <a href="#" class="btn-detalle">Asignar Trabajo</a>
+                                    <a href="#" class="btn-detalle">Ver Calendario</a>
+                                    <a href="#" class="btn-detalle">Historial Completo</a>
+                                    <a href="#" class="btn-detalle">Editar Perfil</a>
+                                </div>
+                            </div>
+
+                            <div class="detalle-columna-derecha">
+                                <h4 class="detalle-titulo">Trabajos Recientes</h4>
+                                <div class="trabajos-contenedor">
+                                    <div class="trabajo-item">
+                                        <div class="trabajo-info">
+                                            <p class="trabajo-nombre">Industrias MNO</p>
+                                            <span class="trabajo-fecha">Instalación Sensores - 2024-11-18</span>
+                                        </div>
+                                        <div class="trabajo-estado en-progreso">En progreso</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                </div>  
+             </section>
+        </main>
+
+        
+     <footer class="pie-pagina">
+    <div class="contenedor-pie">
+        <div class="columna-pie columna-info">
+            <div class="logo">
+                <div class="logo-imagen"></div>
+                <span class="texto-logo">Dalaby</span>
+            </div>
+            <p class="slogan">Especialistas en monitoreo e instalación de sistemas de agua y lluvias para la industria. Soluciones eficientes y sostenibles para tu negocio.</p>
+        </div>
+
+        <div class="columna-pie columna-servicios">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="#">Instalación de Sistemas</a></li>
+                <li><a href="#">Mantenimiento Preventivo</a></li>
+                <li><a href="#">Reparaciones</a></li>
+                <li><a href="#">Consultoría</a></li>
+            </ul>
+        </div>
+
+        <div class="columna-pie columna-contacto">
+            <h4>Contacto</h4>
+            <ul>
+                <li><a href="#"><span>+57 (1) 234-5678</span></a></li>
+                <li><a href="#"><span>info@dalaby.com</span></a></li>
+                <li><a href="#"><span>Bogotá, Colombia</span></a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="derechos-de-autor">
+        <p>© 2024 Dalaby. Todos los derechos reservados.</p>
+    </div>
+
+     </footer>
+
+<script src="../js/Equipo-tecnico.js"></script>
+</body>
+</html>

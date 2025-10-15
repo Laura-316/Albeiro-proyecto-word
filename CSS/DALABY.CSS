@@ -1,0 +1,1230 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #ffffff;
+    font-family: sans-serif; 
+}
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 48px;
+    color: #333;
+    text-decoration: none;
+    font-family: "Praise", cursive;
+    margin-right: 765px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 40px;
+    font-family: "Alegreya SC", serif;
+}
+  
+  nav a {
+    text-decoration: none; 
+    color: #333;
+    font-size: 24px;
+    transition: color 0.3s ease; 
+  }
+  
+  nav a:hover {
+    color: #4d6656; 
+  }
+
+  /*banner*/
+
+  main {
+    height: 100vh;
+    margin-top: 3px;
+    width: 100%;
+
+}
+
+/* --- Estilos del Banner --- */
+.contenedor-principal {
+  /* Mantenemos lo que ya tienes */
+  height: 88vh; 
+  background-color: #FFFDFA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+
+.contenido-banner {
+  /* Mantenemos lo que ya tienes */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  gap: 50px;
+}
+
+/* --- Estilos del contenido de texto (izquierda) --- */
+/* Modifica esta clase */
+.contenido-izquierda {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  /* Quitamos los márgenes negativos que causan problemas */
+}
+
+
+.logoimg{
+  width: 90px;
+  margin-left: -20px;
+}
+
+.slogann{
+  margin-bottom: 40px;
+}
+
+/* Mantén esta clase como está */
+.eslogan-banner {
+  font-family: "Baskervville SC", serif;
+  font-size: 15.50px;
+  color: #555;
+  margin-bottom: 10px;
+  margin-top: -60px;
+  margin-left: 80px;
+  font-weight:normal ;
+}
+
+
+.titulosp{
+  margin-left: -20px;
+}
+
+.titulo-principal {
+  font-size: 3rem;
+  font-family: sans-serif;
+  font-weight: normal ;
+  color: #333;
+  margin: 0;
+  font-family: "Russo One", sans-serif;
+}
+
+.subtitulo-principal {
+  font-size: 3rem;
+  font-family: sans-serif;
+  font-weight: normal;
+  color: #5F7D6A;
+  margin-top: 5px;
+  font-family: "Russo One", sans-serif;
+}
+
+.descripcion-banner {
+  font-family: "Abel", sans-serif;
+  font-size: 1.5rem;
+  color: #666;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+
+/* --- Estilos de los botones --- */
+.botones {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.boton-empezar, .boton-contacto {
+  padding: 12px 25px;
+  border: none;
+  font-family: sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-empezar {
+  background-color: #4d6656;
+  color: #fff;
+}
+
+.boton-empezar:hover {
+  background-color: #3b5042;
+}
+
+.boton-contacto {
+  background-color: transparent;
+  color: #333;
+  border: 2px solid #333;
+}
+
+.boton-contacto:hover {
+  background-color: #f0f0f0;
+}
+.contenido-izquierda {
+  flex: 1; /* Permite que ocupe el espacio disponible */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* Elimina cualquier margin-top negativo aquí */
+}
+
+
+/* --- Estilos del Banner --- */
+.contenedor-principal {
+  height: 88vh;
+  background-color: #FFFDFA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.contenido-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  gap: 50px;
+}
+
+/* --- Estilos del contenido de texto (izquierda) --- */
+.contenido-izquierda {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/* ... (El resto de tus estilos para .contenido-izquierda, .slogann, etc.) ... */
+
+.contenido-derecha {
+  position: relative; /* Contenedor para los círculos */
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-height: 450px; /* Altura de referencia */
+}
+
+/* Estilos para la imagen */
+.imagen-banner {
+  width: 100%;
+  max-width: 600px; /* Limita el tamaño máximo de la imagen */
+  height: auto;
+  border-radius: 60px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.575);
+  position: relative; /* Coloca la imagen encima de los círculos */
+  z-index: 2;
+  margin-left: 50px;
+}
+
+
+/* Estilos para la sección completa de Nosotros */
+.seccion-nosotros {
+  padding: 60px 20px;
+  background-color: #F8F9FA; /* Un fondo claro que hace contraste */
+}
+
+/* Contenedor principal para el contenido, usa Flexbox para las 2 columnas */
+.nosotros-contenido {
+  display: flex;
+  flex-wrap: wrap; /* Permite que las columnas se apilen en pantallas pequeñas */
+  align-items: center; /* Centra los elementos verticalmente */
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px; /* Espacio entre la columna izquierda y derecha */
+}
+
+/* Estilos para la columna de la izquierda (texto y estadísticas) */
+.nosotros-izquierda {
+  flex: 1; /* Le da flexibilidad para ocupar espacio */
+  padding-right: 20px;
+}
+
+/* Estilos para el título "Nosotros" */
+.nosotros-titulo {
+  font-size: 3rem; /* Tamaño grande para el título principal */
+  font-weight: bold;
+  color: #000000; /* Azul oscuro casi negro */
+  margin-bottom: 20px;
+}
+
+/* Estilos para la descripción principal */
+.nosotros-descripcion {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #495057; /* Gris oscuro para el texto del párrafo */
+  margin-bottom: 30px;
+}
+
+/* Contenedor para las estadísticas de Proyectos y Años */
+.nosotros-estadisticas {
+  display: flex;
+  gap: 40px; /* Espacio entre cada estadística */
+  margin-top: 20px;
+  margin-right: 40%;
+  margin-left: 100px;
+}
+
+/* Estilos para cada item de estadística */
+.estadistica-item {
+  text-align: center;
+}
+
+.estadistica-numero {
+  font-size: 2.5rem; /* Números grandes y llamativos */
+  font-weight: bold;
+  color: #5F7D6A; 
+  margin: 0;
+}
+
+.estadistica-texto {
+  font-size: 1rem;
+  color: #6C757D; /* Gris más claro para la descripción */
+  margin-right: 50px;
+  margin-left: 39px;
+}
+
+/* Estilos para la columna de la derecha (imagen y círculos) */
+.nosotros-derecha {
+  flex: 1;
+  position: relative; /* Es el punto de referencia para los círculos */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Estilos comunes para todos los círculos decorativos */
+.circulo-decorativo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: absolute; /* Saca a los círculos del flujo normal del documento */
+  z-index: 1; /* Coloca los círculos detrás de la imagen */
+}
+
+/* Posiciones específicas para cada círculo */
+.circulouno {
+  background-color: #d0e7e68f;
+  top: -10%;
+  left: 4%;
+}
+
+.circulodos {
+  background-color: #5f7d6a30;
+  bottom: 35%;
+  left: 10%;
+  width: 100px;
+  height: 100px;
+}
+
+.circulotres {
+  background-color: #2e231529;
+  top: 95%;
+  right: 10%;
+  transform: translateY(-50%);
+}
+
+/* Estilos para la imagen */
+.nosotros-imagen {
+  width: 100%;
+  max-width: 400px; /* Limita el tamaño máximo de la imagen */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.317);
+  position: relative; /* Coloca la imagen encima de los círculos */
+  z-index: 2;
+}
+
+
+
+
+
+/* --- Estilos para la sección completa --- */
+.valores-container {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.valores-container h2 {
+  font-size: 2.5em;
+  font-weight: normal;
+  color: #333;
+  margin-bottom: 40px;
+  position: relative;
+  font-family: "Russo One", sans-serif;
+}
+
+.valores-container h2::after {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 4px;
+  background-color: #5F7D6A;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* --- Estilos para el contenedor de las tarjetas --- */
+.valores-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* --- Estilos para cada tarjeta individual --- */
+.valor-card {
+  background-color: #f7f7f7;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  max-width: 350px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Estilos para el círculo (actualizado) --- */
+.circulo {
+  width: 70px;
+  height: 70px;
+  background-color: #5F7D6A;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- Estilos para los títulos y párrafos --- */
+.valor-card h3 {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.valor-card p {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* --- Estilos para el contenedor de las tarjetas --- */
+.valores-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* --- Estilos para cada tarjeta individual --- */
+.valor-card {
+  background-color:#efeae380;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  max-width: 350px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Estilos para el círculo (actualizado) --- */
+.circulo {
+  width: 70px;
+  height: 70px;
+  background-color: #5F7D6A;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- Estilos para los íconos dentro del círculo (actualizado) --- */
+.circulo i {
+  color: white;
+  font-size: 2.5em;
+}
+
+/* --- Estilos para los títulos y párrafos --- */
+.valor-card h3 {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.valor-card p {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+  text-align: center;
+}
+
+
+
+
+
+/* --- Estilos para la sección completa de Misión y Visión --- */
+.mision-vision-container {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.mision-vision-container h2 {
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Línea verde debajo del título "Misión y Visión" */
+.mision-vision-container h2::after {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 4px;
+  background-color: #5F7D6A;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* --- Estilos para el contenedor de las tarjetas de Misión y Visión --- */
+.mision-vision-cards {
+  display: flex;
+  justify-content: center;
+  gap: 180px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* --- Estilos para cada tarjeta individual (Misión o Visión) --- */
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  max-width: 450px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Alinea los elementos a la izquierda dentro de la tarjeta */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative; /* **IMPORTANTE:** Para posicionar el pseudo-elemento */
+  overflow: hidden; /* **IMPORTANTE:** Para que la forma se corte en el borde */
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* --- NUEVO: Forma decorativa en la esquina superior derecha --- */
+.card::after {
+  content: '';
+  position: absolute;
+  top: -20px; 
+  right: -20px; 
+  width: 60px; 
+  height: 60px; 
+  background-color: #d1cdc778; 
+  border-radius: 20px 30px 30px 30px; 
+  transform: rotate(45deg); 
+  z-index: 1; }
+
+/* Aseguramos que el contenido principal de la tarjeta esté encima de la decoración */
+.card .circulo,
+.card h3,
+.card p {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* --- Estilos para el círculo (reutilizado de Nuestros Valores) --- */
+.circulomivi{
+  width: 70px;
+  height: 70px;
+  background-color: #5F7D6A;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* --- Estilos para los títulos y párrafos dentro de las tarjetas --- */
+.card h3 {
+  font-size: 1.8em;
+  color: #333;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.card p {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+  text-align: left;
+}
+
+
+
+
+/* --- Estilos para la sección completa --- */
+.nuestros-servicios {
+    padding: -800px 10px;
+    text-align: center;
+  
+}
+
+.servicios-header h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 10px;
+    font-family: "Russo One", sans-serif;
+}
+
+.servicios-header p {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* --- Estilos para el contenedor de las tarjetas --- */
+.servicios-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espacio entre las tarjetas */
+    flex-wrap: wrap; /* Permite que las tarjetas se ajusten a pantallas más pequeñas */
+}
+
+/* --- Estilos para cada tarjeta individual --- */
+.servicio-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    max-width: 350px;
+    flex: 1;
+    overflow: hidden; /* **Importante** para que la imagen se adapte a las esquinas redondeadas */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+    transform: translateY(-5px); /* Pequeño levantamiento al pasar el mouse */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Estilos para la imagen dentro de la tarjeta --- */
+.servicio-card img {
+    width: 100%; /* La imagen ocupa todo el ancho de la tarjeta */
+    height: 200px; /* Altura fija para que todas las imágenes tengan el mismo tamaño */
+    object-fit: cover; /* Recorta la imagen para que se adapte sin distorsionarse */
+}
+
+/* Estilo para la línea divisoria dentro de las tarjetas */
+.card-divider {
+    border: none; /* Elimina el borde por defecto */
+    border-top: 2px dashed #d1d1d1; /* Crea la línea punteada */
+    margin: 20px 20px 10px; /* Ajusta los márgenes: arriba, lados, abajo */
+}
+/* --- Estilos para el contenido de texto dentro de la tarjeta --- */
+.card-content {
+    padding: 20px;
+    text-align: left; /* Alinea el texto a la izquierda como en tu diseño */
+}
+
+.card-content h3 {
+    font-size: 1.7rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+
+
+.card-content p {
+    font-size: 1.2rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* --- Estilos para la sección completa --- */
+.por-que-dalaby {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.por-que-header h2 {
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.por-que-header p {
+  font-size: 1.2em;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* --- ESTO ES CLAVE PARA LA POSICIÓN --- */
+
+/* --- ESTO ES CLAVE PARA LA POSICIÓN DENTRO DE CADA CUADRO --- */
+.ventaja-item {
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 20px;
+}
+
+.ventaja-itemun {
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 20px;
+  margin-right: -5%;
+}
+
+.ventaja-itemdos {
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 20px;
+}
+
+.ventaja-itemun {
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 20px;
+  margin-right: -5%;
+}
+
+.ventaja-itemdos {
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: -10px;
+}
+
+
+.ventaja-itemtres{
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 20px;
+  margin-right: 73%;
+}
+
+
+
+.ventaja-itemcua{
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 40px;
+  margin-right: -4%;
+  margin-top: -294px;
+}
+
+.ventaja-itemtcin{
+  display: flex;
+  flex-direction: column;
+  /* Centra los elementos (círculo, título, párrafo) horizontalmente */
+  align-items: center; 
+  text-align: center;
+  padding: 40px;
+  margin-left: 65%;
+  margin-top: -294px;
+}
+
+
+
+
+
+/* --- NUEVA SOLUCIÓN CON FLEXBOX --- */
+.ventajas-grid {
+  display: flex; /* CAMBIO CLAVE: Usamos Flexbox en lugar de Grid */
+  flex-wrap: wrap; /* Permite que los elementos se envuelvan en nuevas filas */
+  justify-content: center; /* Centra los elementos horizontalmente */
+  
+  /* El resto de las propiedades se mantienen */
+  gap: 100px; 
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+/* Reutilizamos la clase del círculo */
+.circulov {
+  width: 60px;
+  height: 60px;
+  background-color: #D0E7E6;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.ventaja-item h3 {
+  font-size: 1.3em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.ventaja-item p {
+  font-size: 0.95em;
+  color: #666;
+  line-height: 1.6;
+}
+
+.seccion-formulario {
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column; /* Cambio clave: Apila los elementos verticalmente */
+  align-items: center; /* Centra los elementos horizontalmente */
+  background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab); /* Degradado de rojo a azul de izquierda a derecha */
+}
+
+.encabezado-solicitud {
+  text-align: center; /* Centra el texto */
+  max-width: 700px;
+  margin-bottom: 60px; /* Espacio entre el encabezado y el contenido principal */
+}
+
+.titulo-formulario {
+  font-size: 2.5em;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitulo-formulario {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+}
+
+.contenedor-formu {
+  display: flex;
+  gap: 60px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Estilos para el lado izquierdo (Razones y Contacto) */
+.lado-izquierdo {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+.contenedor-razones {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.titulo-razones {
+  font-size: 2em;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.item-razon {
+  display: flex; /* Coloca los elementos uno al lado del otro */
+  align-items: center; /* Centra los elementos verticalmente */
+  margin-bottom: 30px; /* Espacio entre cada elemento */
+}
+
+
+
+
+.cuadradouno {
+  width: 92px;
+  height: 60px;
+  background-color: #5F7D6A;
+  border-radius: 8px;
+  margin-right: 20px; /* Espacio entre el cuadrado y el texto */
+}
+
+.cuadrados {
+  width: 80px;
+  height: 60px;
+  background-color: #5F7D6A;
+  border-radius: 8px;
+  margin-right: 20px; /* Espacio entre el cuadrado y el texto */
+}
+
+.cuadradotres {
+  width: 75px;
+  height: 60px;
+  background-color: #5F7D6A;
+  border-radius: 8px;
+  margin-right: 20px; /* Espacio entre el cuadrado y el texto */
+}
+
+
+
+
+
+.subtitulo-razon {
+  color: #2f4f2c;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.texto-razon-agrupado {
+  display: flex;
+  flex-direction: column;
+}
+
+.texto-razon {
+  color: #666;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+.contenedor-info-contacto {
+
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.circuloinfo {
+  width: 50px;
+  height: 45px;
+  background-color: #D0E7E6;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.titulo-info-contacto {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #333;
+  margin: 5px;
+  font-family: "Aclonica", sans-serif;
+}
+
+.item-info-contacto {
+  display: flex;
+  align-items: center;
+  font-family: "Aclonica", sans-serif;
+  margin-top: -10px;
+}
+
+.texto-contacto {
+  font-size: 1em;
+  color: #666;
+  margin: 0;
+    font-family: "Aclonica", sans-serif;
+}
+
+/* Estilos para el lado derecho (Formulario) */
+.lado-derecho {
+  flex: 1;
+}
+
+/* Estilos del contenedor del formulario */
+.contenedor-formulario {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 500px; /* Hace el contenedor menos ancho */
+  margin: auto; /* Centra el contenedor en la página */
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+}
+
+.fila-formulario {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.grupo-formulario {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.grupo-formulario.ancho-completo {
+  flex: none;
+  width: 100%;
+}
+
+label {
+  font-size: 0.9em;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Estilos de los campos de entrada, select y textarea */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 8px; /* Borde más redondeado */
+  background-color: #fff;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4f6352;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #aaa;
+}
+
+/* Estilos del botón de envío */
+.boton-enviar {
+  padding: 15px 30px;
+  font-size: 1em;
+  font-weight: bold;
+  color: #fff;
+  background-color: #4f6352;
+  border: none;
+  border-radius: 8px; /* Borde más redondeado */
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  align-self: flex-end;
+}
+
+.boton-enviar:hover {
+  background-color: #3e5040;
+  transform: translateY(-2px);
+}
+.footer {
+  background-color: #4b4743; /* fondo oscuro */
+  color: #f5f5f5;
+  padding: 40px 20px 20px;
+  font-family: "Mulish", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer h2.logo {
+  font-family: "Playfair Display", serif; /* o la tipografía que uses */
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.footer h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.footer p,
+.footer ul li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer a {
+  color: #bbb;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #666;
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* ========================================================= */
+/* ESTILOS DEL CHATBOT */
+/* ========================================================= */
+
+/* Estilos del botón flotante (Toggle) */
+#chatbot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #007bff7d; /* Color primario, ajusta a la paleta de Dalaby */
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  line-height: 60px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000; /* Asegura que esté por encima de todo */
+  transition: background-color 0.3s ease;
+}
+
+#chatbot-toggle:hover {
+  background-color: #0057b38e; /* Tono más oscuro al pasar el ratón */
+}
+
+/* Estilos del contenedor principal del chat */
+#chatbot-container {
+  position: fixed;
+  bottom: 90px; /* Se sitúa arriba del botón de toggle */
+  right: 20px;
+  width: 350px;
+  height: 450px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+  
+  /* Propiedades de visualización y diseño */
+  display: none; /* Debe estar oculto por defecto */
+  flex-direction: column;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  transition: transform 0.3s ease;
+}
+
+/* Estilos de la cabecera del chat */
+.chatbot-header {
+  background-color: #007bff7f; /* Color de cabecera */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+/* Estilos del área de mensajes */
+.chatbot-messages {
+  flex-grow: 1; /* Ocupa el espacio restante */
+  padding: 10px;
+  overflow-y: auto; /* Permite desplazamiento */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Estilos del área de entrada de texto */
+.chatbot-input {
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+}
+
+.chatbot-input input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.chatbot-input button {
+  background-color: #007bff62;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.chatbot-input button:hover {
+  background-color: #0057b35b;
+}
+
+/* Estilos para los mensajes */
+.message {
+  max-width: 75%;
+  padding: 8px 12px;
+  border-radius: 15px;
+  line-height: 1.4;
+  word-wrap: break-word; /* Rompe palabras largas si es necesario */
+}
+
+/* Estilo para los mensajes del USUARIO */
+.user-message {
+  align-self: flex-end; /* Alinea a la derecha */
+  background-color: #DCF8C6; /* Verde claro (simulando WhatsApp/Telegram) */
+  color: #333;
+}
+
+/* Estilo para los mensajes del BOT */
+.bot-message {
+  align-self: flex-start; /* Alinea a la izquierda */
+  background-color: #EEEEEE; /* Gris claro */
+  color: #333;
+}

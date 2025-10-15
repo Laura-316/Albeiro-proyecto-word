@@ -1,0 +1,627 @@
+/*
+ * Estilos generales del cuerpo y reseteo
+ */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Asegura que el padding y el borde se incluyan en el ancho/alto total */
+}
+
+body {
+    background-color: #f4f7f6;
+    font-family: sans-serif;
+    color: #2E2315;
+}
+
+main {
+    max-width: 1400px; /* Ancho máximo para el contenido principal */
+    margin: 0 auto; /* Centra el contenedor en la página */
+    padding: 0 20px; /* Agrega un espacio a la izquierda y derecha */
+}
+
+/*
+ * Estilos del encabezado (header)
+ */
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 24px;
+    color: #171f2a;
+    margin-left: 30px;
+}
+
+.logo-imagen {
+    width: 60px;
+    height: 60px;
+    background-image: url('../IMAGENES/logo-removebg-preview.png'); /* Asegúrate de que la ruta de la imagen sea correcta */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.texto-logo {
+    font-size: 35px;
+    font-family: "Lobster", sans-serif;
+    margin-left: 10px;
+    color: #2E2315;
+    font-weight: normal;
+    height: 45px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    gap: 60px;
+    font-family: "Alegreya SC", serif;
+    margin-left: 450px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #4d6656;
+}
+
+/*
+ * Contenedor principal del portal del técnico
+ */
+.contenedor-portal-tecnico {
+    background-color: #5f7d6a5d;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0;
+    min-height: auto;
+}
+
+/*
+ * Contenedor blanco con información del portal
+ */
+.Portal-informacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 15px 30px;
+    min-height: 150px;
+    margin-bottom: 45px;
+}
+
+/*
+ * Contenedor del lado izquierdo (título y saludos)
+ */
+.portal-titulo-saludo {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    height: 100%;
+    margin-top: 10px;
+}
+
+.portal-titulo-saludo h1 {
+    font-family: "Aclonica", sans-serif;
+    color: #2E2315;
+    margin: 0;
+    font-size: 28px;
+}
+
+.portal-titulo-saludo .saludo {
+    font-family: "Abel", sans-serif;
+    color: #333;
+    margin: 5px 0 0 0;
+}
+
+/* Estilos para centrar la frase de la jornada en la parte inferior. */
+.jornada {
+    margin-top: 50px;
+    text-align: center;
+    font-family: "Aclonica", sans-serif;
+    color: #2E2315;
+    font-size: 24px;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.203);
+    margin-left: 200px;
+}
+
+/*
+ * Contenedor del lado derecho (próxima asignación)
+ */
+.c-proxima-visita {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    flex-shrink: 0;
+    margin-top: auto;
+    margin-bottom: 84px;
+}
+
+.c-proxima-visita .titulo-asignacion {
+    font-family: "Abel", sans-serif;
+    color: #333;
+    margin: 0;
+    font-size: 14px;
+}
+
+.c-proxima-visita .fecha-hora {
+    font-family: "Aclonica", sans-serif;
+    color: #2E2315;
+    margin: 5px 0 0 0;
+}
+
+/*
+ * Contenedor de los enlaces de navegación con iconos (Dashboard, Asignaciones, etc.)
+ */
+.contenedor-botones-navegacion {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.347);
+    margin: 30px auto 50px auto;
+    max-width: fit-content;
+    margin-left: 8px; /* Ajusta este valor si necesitas centrarlo más */
+}
+
+/* Estilo para cada enlace (botón) */
+.boton-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: transparent;
+    color: #555;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    gap: 8px;
+}
+
+/* Estilo para los iconos dentro de los botones */
+.boton-nav i {
+    font-size: 18px;
+}
+
+/* Efecto al pasar el cursor sobre los botones */
+.boton-nav:hover {
+    background-color: #e0e0e0;
+}
+
+/* Estilo para el botón activo o seleccionado */
+.boton-nav.activo {
+    background-color: #5d7d6a;
+    color: white;
+}
+
+/*
+ * Estilos generales de la sección de Mis Asignaciones de Trabajo
+ */
+.seccion-asignaciones {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    margin-top: 30px; /* Espacio para separar de la navegación superior */
+}
+
+/* Estilos para el encabezado de la sección (título y select) */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.encabezado h2 {
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.filtro-desplegable {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Estilos para las tarjetas de resumen (Total, En Progreso, etc.) */
+.tarjetas-resumen {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.tarjeta {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    /* Transición para el efecto hover */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.tarjeta:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+    transform: translateY(-5px); /* Efecto de "elevación" para un mejor UX */
+    cursor: pointer; /* Cambia el cursor para indicar que es interactivo */
+}
+
+.tarjeta span {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* Colores específicos para cada tipo de tarjeta de resumen */
+.total {
+    border: 1px solid #e1eafc;
+}
+
+.total span {
+    color: #5a77ff;
+}
+
+.en-progreso {
+    border: 1px solid #d2f3e8;
+}
+
+.en-progreso span {
+    color: #28a745;
+}
+
+.programadas {
+    border: 1px solid #ffeccf;
+}
+
+.programadas span {
+    color: #ffc107;
+}
+
+.urgente {
+    border: 1px solid #f9d2d2;
+}
+
+.urgente span {
+    color: #dc3545;
+}
+
+
+/*
+ * Estilos para cada ITEM DE ASIGNACIÓN (la tarjeta grande con detalles)
+ */
+.item-asignacion {
+    background-color: #fcfcfc;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 20px; /* Espacio entre tarjetas o entre el resumen y la primera tarjeta */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.item-asignacion:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.encabezado-asignacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.encabezado-asignacion h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.etiquetas-estado {
+    display: flex;
+    gap: 10px;
+}
+
+.etiqueta-estado {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+
+.estado-en-progreso {
+    background-color: #5d7d6a; /* Color verde/gris */
+}
+
+.estado-alta {
+    background-color: #f0ad4e; /* Color naranja */
+}
+
+/* Detalles principales de la asignación (descripción, sub-descripción, grid) */
+.detalles-asignacion {
+    margin-bottom: 20px;
+}
+
+.detalles-asignacion .descripcion {
+    font-weight: bold;
+    color: #2e2315;
+    margin: 5px 0;
+}
+
+.detalles-asignacion .sub-descripcion {
+    font-size: 14px;
+    color: #666;
+    margin: 5px 0 15px;
+}
+
+.grid-detalles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.item-detalle span {
+    font-weight: bold;
+    color: #2e2315;
+    display: block; /* Para que el texto "Fecha y Hora" esté en su propia línea */
+}
+
+.item-detalle p {
+    margin: 5px 0 0 0;
+}
+
+/* Botones de acción (Completar, Ver Detalles) */
+.acciones-asignacion {
+    display: flex;
+    justify-content: flex-end; /* Alinea los botones a la derecha */
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.boton {
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.boton-completar {
+    background-color: #5d7d6a;
+    color: white;
+}
+
+.boton-completar:hover {
+    background-color: #4d6656;
+}
+
+.boton-detalles {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.boton-detalles:hover {
+    background-color: #d0d0d0;
+}
+
+/*
+ * Estilos para la sección de detalles extendidos (el desplegable al hacer clic)
+ */
+.detalles-extendidos {
+    display: none; /* Oculto por defecto */
+    margin-top: 20px;
+    border-top: 1px solid #eee; /* Separador visual */
+    padding-top: 20px;
+    animation: fadeIn 0.5s ease-in-out; /* Animación de aparición */
+}
+
+/* Animación para que aparezca suavemente */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos de las columnas internas para la información extendida */
+.columnas-detalles {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las columnas se envuelvan en pantallas pequeñas */
+    gap: 30px;
+}
+
+.columna-izquierda,
+.columna-derecha {
+    flex: 1; /* Permite que las columnas ocupen el espacio disponible */
+    min-width: 280px; /* Ancho mínimo para que el contenido no se comprima demasiado */
+}
+
+.seccion-lista,
+.seccion-informacion {
+    margin-bottom: 20px;
+}
+
+.seccion-lista h3,
+.seccion-informacion h3 {
+    font-size: 16px;
+    color: #2e2315;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee; /* Línea para separar los títulos */
+    padding-bottom: 5px;
+}
+
+.seccion-lista ul {
+    list-style: none;
+    padding: 0;
+}
+
+.seccion-lista li {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+    display: flex; /* Para alinear el checkbox con el texto */
+    align-items: center;
+}
+
+.seccion-lista input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.1); /* Hace los checkboxes un poco más grandes */
+}
+
+.contenedor-informacion p,
+.contenedor-informacion a {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.contenedor-informacion strong {
+    color: #2e2315;
+}
+
+.contenedor-informacion a {
+    color: #5a77ff; /* Color de enlace */
+    text-decoration: none;
+}
+
+.contenedor-informacion a:hover {
+    text-decoration: underline;
+}
+/* Estilo general del footer */
+.pie-pagina {
+    background-color: #2c2c2c;
+    color: #f1f1f1;
+    padding: 40px 20px 20px 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+}
+
+/* Contenedor principal de las columnas */
+.contenedor-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo para cada columna */
+.columna-pie {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Estilo de la columna de info (logo y slogan) */
+.columna-info .logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.columna-info .logo-imagen {
+    width: 30px;
+    height: 30px;
+    background-color: #5c8e81;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.columna-info .texto-logo {
+    font-size: 1.5rem;
+   
+    color: #fff;
+
+}
+
+.columna-info .slogan {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* Estilo para los títulos de las columnas */
+.columna-pie h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #fff;
+    border-bottom: 2px solid #5c8e81;
+    padding-bottom: 5px;
+}
+
+/* Estilo para las listas (Servicios y Contacto) */
+.columna-pie ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.columna-pie li {
+    margin-bottom: 10px;
+}
+
+.columna-pie a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.columna-pie a:hover {
+    color: #fff;
+}
+
+/* Estilo para la sección de derechos de autor */
+.derechos-de-autor {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.derechos-de-autor p {
+    font-size: 0.8rem;
+    color: #999;
+}

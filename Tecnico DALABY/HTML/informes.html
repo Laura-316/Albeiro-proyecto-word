@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generar Informes</title>
+    <link rel="stylesheet" href="../CSS/informes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="logo-imagen"></div>
+            <span class="texto-logo">Dalaby</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">INICIO</a></li>
+                <li><a href="#">NOSOTROS</a></li>
+                <li><a href="#">SERVICIOS</a></li>
+                <li><a href="#">CONTACTOS</a></li>
+                <li><a href="#">PANEL DE TECNICO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contenedor-portal-tecnico">
+        <div class="Portal-informacion">
+            <div class="portal-titulo-saludo">
+                <h1>PORTAL DE TECNICO</h1>
+                <p class="saludo">BIENVENIDO, INGENIERO GERARD WAYS</p>
+                <p class="jornada">QUE TENGAS UNA MUY BONITA JORNADA :)</p>
+            </div>
+            <div class="c-proxima-visita">
+                <p class="titulo-asignacion">PROXIMA ASIGNACION</p>
+                <p class="fecha-hora">Hoy, 9:15 AM - FABRICA XYZ</p>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="contenedor-botones-navegacion">
+            <a href="tecasign.html" class="boton-nav">
+                <i class="fas fa-th-large"></i> <span>DASHBOARD</span>
+            </a>
+            <a href="tecasign.html" class="boton-nav">
+                <i class="fas fa-briefcase"></i> <span>ASIGNACIONES</span>
+            </a>
+            <a href="#" class="boton-nav activo">
+                <i class="fas fa-file-alt"></i> <span>INFORMES</span>
+            </a>
+            <a href="#" class="boton-nav">
+                <i class="fas fa-box"></i> <span>RECURSOS</span>
+            </a>
+        </div>
+
+        <div class="contenedor-informes">
+            <h2>Generar Informe de Trabajo</h2>
+            <div class="formulario-informe">
+                <div class="campo-formulario">
+                    <label for="seleccionar-asignacion">Seleccionar asignación</label>
+                    <select id="seleccionar-asignacion">
+                        <option>Seleccionar asignación...</option>
+                        <option>Empresa Industrial ABC - Sistema Principal - Edificio A</option>
+                        <option>Fábrica XYZ - Sistema de Emergencia</option>
+                    </select>
+                </div>
+                <div class="campo-formulario">
+                    <label for="tipo-informe">Tipo de Informe</label>
+                    <select id="tipo-informe">
+                        <option>Mantenimiento</option>
+                        <option>Inspección</option>
+                        <option>Reparación</option>
+                        <option>Instalación</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie columna-info">
+                <div class="logo">
+                    <div class="logo-imagen"></div>
+                    <span class="texto-logo">Dalaby</span>
+                </div>
+                <p class="slogan">Especialistas en monitoreo e instalación de sistemas de agua y lluvias para la industria. Soluciones eficientes y sostenibles para tu negocio.</p>
+            </div>
+    
+            <div class="columna-pie columna-servicios">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#">Instalación de Sistemas</a></li>
+                    <li><a href="#">Mantenimiento Preventivo</a></li>
+                    <li><a href="#">Reparaciones</a></li>
+                    <li><a href="#">Consultoría</a></li>
+                </ul>
+            </div>
+    
+            <div class="columna-pie columna-contacto">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="#"><span>+57 (1) 234-5678</span></a></li>
+                    <li><a href="#"><span>info@dalaby.com</span></a></li>
+                    <li><a href="#"><span>Bogotá, Colombia</span></a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="derechos-de-autor">
+            <p>© 2024 Dalaby. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

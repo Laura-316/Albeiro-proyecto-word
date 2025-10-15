@@ -1,0 +1,973 @@
+/* ========================================= */
+/* ===== 1. ESTILOS GENERALES Y LAYOUT ===== */
+/* ========================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+    overflow-x: hidden; /* Evita el scroll horizontal por desbordamiento */
+}
+
+.contenedor-principal {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px; /* Padding único y consistente en todos los lados */
+}
+
+/* ========================================= */
+/* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+/* ========================================= */
+
+/* --- Encabezado Principal (Barra Superior) --- */
+.encabezado-principal {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo-imagen {
+    width: 50px;
+    height: 50px;
+    background-image: url('../imagenes/logo-removebg-preview.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    color: #2E2315;
+}
+
+.texto-logo {
+    margin-left: 10px;
+    color: #2E2315;
+    font-family: "Praise", cursive;
+}
+
+.enlaces-navegacion a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-size: 20px;
+    font-family: "Alegreya SC", serif;
+}
+
+/* --- Encabezado del Panel --- */
+.encabezado-panel {
+    background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab);
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centro-administracion {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #2E2315;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.centro-administracion i {
+    margin-right: 8px;
+    color: #2E2315;
+}
+
+.titulo-panel {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 300;
+    color: #2E2315;
+    font-family: "Aclonica", sans-serif;
+}
+
+.subtitulo-panel {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #2E2315;
+}
+
+.info-usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #2E2315;
+}
+
+.info-usuario .nombre-usuario {
+    font-size: 18px;
+    font-weight: normal;
+    color: #2E2315;
+    font-family: "Russo One", sans-serif;
+}
+
+.info-usuario .rol-usuario {
+    font-style: italic;
+    color: #2E2315;
+}
+
+.info-usuario .info-version {
+    margin-left: 20px;
+}
+
+/* --- Navegación del Panel --- */
+.contenedor-nav-panel {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0 20px;
+    font-family: "Alegreya SC", serif;
+}
+
+.nav-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 80px;
+}
+
+.item-nav {
+    padding: 15px 20px;
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.item-nav i {
+    margin-right: 8px;
+}
+
+.item-nav.activo {
+    color: #fff;
+    background-color: #5F7D6A;
+    border-radius: 5px 5px 0 0;
+    font-weight: bold;
+}
+
+/* ========================================= */
+/* ===== 3. CONTENIDO PRINCIPAL CLIENTES ===== */
+/* ========================================= */
+
+.encabezado-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.titulo-seccion {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 0;
+    font-family: "Alegreya SC", serif;
+}
+
+.subtitulo-seccion {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Botón "Nuevo Cliente" */
+.btn-nuevo-cliente {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #5c8e81;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-nuevo-cliente:hover {
+    background-color: #4b7367;
+}
+
+/* --- Sección de Búsqueda y Filtro --- */
+.barra-busqueda-filtro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    margin-top: 20px;
+    margin-bottom: 70px;
+}
+
+.contenedor-busqueda {
+    position: relative;
+    flex: 1;
+}
+
+.input-busqueda {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #555;
+    background-color: #f9f9f9;
+}
+
+.icono-busqueda {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.contenedor-filtro {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Oculta los radio buttons, solo queremos usar el label */
+input[type="radio"] {
+    display: none;
+}
+
+.opcion-filtro {
+    cursor: pointer;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 0.9rem;
+    color: #555;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.opcion-filtro.principal {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Estilos para la opción de filtro seleccionada */
+#filtro-todos:checked + .opcion-filtro,
+#filtro-activos:checked + .opcion-filtro,
+#filtro-inactivos:checked + .opcion-filtro,
+#filtro-pendientes:checked + .opcion-filtro {
+    background-color: #428bca;
+    color: #fff;
+    border-color: #428bca;
+    font-weight: bold;
+}
+
+/* =========================================== */
+/* ===== 4. ESTILOS DE LA TARJETA CLIENTE ===== */
+/* =========================================== */
+
+/* Contenedor general de las tarjetas */
+.lista-clientes {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Lógica de visibilidad de las tarjetas según el filtro de radio */
+#filtro-activos:checked ~ .lista-clientes .tarjeta-cliente:not(.activo) {
+    display: none;
+}
+
+#filtro-inactivos:checked ~ .lista-clientes .tarjeta-cliente:not(.inactivo) {
+    display: none;
+}
+
+#filtro-pendientes:checked ~ .lista-clientes .tarjeta-cliente:not(.pendiente) {
+    display: none;
+}
+
+.tarjeta-cliente {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+/* --- Cabecera de la Tarjeta (Nombre y Estado) --- */
+.cabecera-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px 0 20px;
+}
+
+.info-nombre-estado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.info-nombre-estado h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.estado {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Colores para los estados */
+.estado.activo {
+    color: #28a745;
+    background-color: #e2f4e8;
+}
+
+.estado.inactivo {
+    color: #dc3545;
+    background-color: #fcebeb;
+}
+
+.estado.pendiente {
+    color: #ffc107;
+    background-color: #fff4e5;
+}
+
+.estado.mantenimiento {
+    color: #d1952e;
+    background-color: #fff4e5;
+}
+
+.estado.inoperativo {
+    color: #dc3545;
+    background-color: #fcebeb;
+}
+
+.acciones-cliente {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-accion-editar,
+.btn-accion-borrar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    color: #777;
+}
+
+.btn-accion-editar:hover,
+.btn-accion-borrar:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-accion-editar i {
+    color: #5c8e81;
+}
+
+.btn-accion-borrar i {
+    color: #e74c3c;
+}
+
+/* --- Información de Contacto (Debajo de la cabecera) --- */
+.info-contacto-principal {
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.info-contacto-principal p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #777;
+    flex: 1;
+    min-width: 150px;
+}
+
+.info-contacto-principal span {
+    font-weight: bold;
+    color: #555;
+}
+
+/* --- Contenedores de Información Adicional (los 4 recuadros beige) --- */
+.info-adicional-wrapper {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.item-info {
+    flex: 1;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+.item-info .etiqueta-info {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 5px;
+    white-space: nowrap;
+}
+
+.item-info .valor-info {
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+}
+
+.item-info .monto-facturado {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* ========================================= */
+/* ===== 5. SECCIÓN DESPLEGABLE (OCULTA) ===== */
+/* ========================================= */
+
+.detalles-ocultos {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 20px 20px 20px;
+}
+
+.tarjeta-cliente.expandida .detalles-ocultos {
+    max-height: 1000px;
+}
+
+.tarjeta-cliente.expandida .btn-desplegar i {
+    transform: rotate(180deg);
+}
+
+.info-desplegable {
+    flex: 1;
+}
+
+.sistemas-instalados {
+    flex: 1;
+    padding: 0;
+    border-radius: 8px;
+}
+
+.sistemas-instalados h5 {
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.sistema-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 10px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+}
+
+.sistema-item:last-child {
+    margin-bottom: 0;
+}
+
+.sistema-item p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.estado-sistema {
+    font-size: 0.8rem;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.estado-sistema.operativo {
+    color: #28a745;
+    background-color: #e2f4e8;
+}
+
+.estado-sistema.inoperativo {
+    color: #dc3545;
+    background-color: #fcebeb;
+}
+
+.estado-sistema.mantenimiento {
+    color: #d1952e;
+    background-color: #fff4e5;
+}
+
+.acciones-expandidas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.btn-cliente {
+    background-color: #fff;
+    color: #5c8e81;
+    padding: 8px 15px;
+    border: 1px solid #5c8e81;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-cliente:hover {
+    background-color: #5c8e81;
+    color: #fff;
+}
+
+.acciones-expandir {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+    border-top: 1px solid #eee;
+}
+
+.btn-desplegar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #f0f2f5;
+    color: #555;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.btn-desplegar:hover {
+    background-color: #e0e2e5;
+}
+
+/* ========================================= */
+/* ===== 6. PIE DE PÁGINA (FOOTER) ===== */
+/* ========================================= */
+
+.pie-pagina {
+    background-color: #2c2c2c;
+    color: #f1f1f1;
+    padding: 40px 20px 20px 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+.contenedor-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-pie {
+    flex: 1;
+    min-width: 200px;
+}
+
+.columna-info .logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.columna-info .logo-imagen {
+    width: 30px;
+    height: 30px;
+    background-color: #5c8e81;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.columna-info .texto-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.columna-info .slogan {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.columna-pie h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #fff;
+    border-bottom: 2px solid #5c8e81;
+    padding-bottom: 5px;
+}
+
+.columna-pie ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.columna-pie li {
+    margin-bottom: 10px;
+}
+
+.columna-pie a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.columna-pie a:hover {
+    color: #fff;
+}
+
+.derechos-de-autor {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.derechos-de-autor p {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+
+
+/* Media Query for Laptops (1024px to 1440px) */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  /* General Body and Layout Adjustments */
+  body {
+    font-size: 14px; /* Slightly smaller base font size */
+  }
+
+  .contenedor-principal {
+    max-width: 1200px; /* Reduce max-width for better fit */
+    padding: 15px; /* Slightly smaller padding */
+  }
+
+  /* ========================================= */
+  /* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+  /* ========================================= */
+
+  /* Encabezado Principal */
+  .encabezado-principal {
+    padding: 8px 15px; /* Reduce padding */
+  }
+
+  .logo {
+    font-size: 32px; /* Smaller logo font */
+  }
+
+  .logo-imagen {
+    width: 40px;
+    height: 40px; /* Smaller logo image */
+  }
+
+  .texto-logo {
+    margin-left: 8px;
+    font-size: 1.8rem; /* Adjust logo text size */
+  }
+
+  .enlaces-navegacion a {
+    font-size: 18px; /* Smaller navigation links */
+    margin: 0 10px; /* Reduce spacing */
+  }
+
+  /* Encabezado del Panel */
+  .encabezado-panel {
+    padding: 70px 15px; /* Reduce padding */
+  }
+
+  .titulo-panel {
+    font-size: 28px; /* Smaller panel title */
+  }
+
+  .subtitulo-panel {
+    font-size: 14px;
+  }
+
+  .centro-administracion {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .info-usuario {
+    font-size: 13px;
+    margin-top: 25px;
+  }
+
+  .info-usuario .nombre-usuario {
+    font-size: 16px;
+  }
+
+  .info-usuario .info-version {
+    margin-left: 15px;
+  }
+
+  /* Navegación del Panel */
+  .contenedor-nav-panel {
+    padding: 0 15px;
+  }
+
+  .nav-panel {
+    padding: 0 60px; /* Reduce padding */
+  }
+
+  .item-nav {
+    font-size: 13px; /* Smaller nav items */
+    padding: 12px 15px;
+  }
+
+  /* ========================================= */
+  /* ===== 3. CONTENIDO PRINCIPAL CLIENTES ===== */
+  /* ========================================= */
+
+  .encabezado-contenido {
+    margin-top: 15px;
+  }
+
+  .titulo-seccion {
+    font-size: 1.3rem; /* Smaller section title */
+  }
+
+  .subtitulo-seccion {
+    font-size: 0.85rem;
+  }
+
+  .btn-nuevo-cliente {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  /* Sección de Búsqueda y Filtro */
+  .barra-busqueda-filtro {
+    gap: 50px; /* Reduce gap */
+    margin-bottom: 50px;
+  }
+
+  .input-busqueda {
+    padding: 8px 12px 8px 35px;
+    font-size: 0.85rem;
+  }
+
+  .icono-busqueda {
+    left: 12px;
+  }
+
+  .opcion-filtro {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  /* =========================================== */
+  /* ===== 4. ESTILOS DE LA TARJETA CLIENTE ===== */
+  /* =========================================== */
+
+  .lista-clientes {
+    gap: 12px; /* Smaller gap between cards */
+  }
+
+  .tarjeta-cliente {
+    border-radius: 8px;
+  }
+
+  .cabecera-tarjeta {
+    padding: 15px 15px 0 15px;
+  }
+
+  .info-nombre-estado h4 {
+    font-size: 1rem;
+  }
+
+  .estado {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+  }
+
+  .acciones-cliente {
+    gap: 8px;
+  }
+
+  .btn-accion-editar,
+  .btn-accion-borrar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .info-contacto-principal {
+    padding: 0 15px;
+    margin-top: 15px;
+    gap: 12px;
+  }
+
+  .info-contacto-principal p {
+    font-size: 0.85rem;
+    min-width: 130px;
+  }
+
+  .info-adicional-wrapper {
+    padding: 0 15px;
+    margin-top: 15px;
+    gap: 10px;
+  }
+
+  .item-info {
+    padding: 12px;
+    margin: 4px;
+  }
+
+  .item-info .etiqueta-info {
+    font-size: 13px;
+  }
+
+  .item-info .valor-info {
+    font-size: 15px;
+  }
+
+  /* ========================================= */
+  /* ===== 5. SECCIÓN DESPLEGABLE (OCULTA) ===== */
+  /* ========================================= */
+
+  .detalles-ocultos {
+    padding: 0 15px 15px 15px;
+    gap: 15px;
+  }
+
+  .sistemas-instalados h5 {
+    font-size: 0.95rem;
+  }
+
+  .sistema-item {
+    padding: 8px;
+    margin-bottom: 6px;
+  }
+
+  .sistema-item p {
+    font-size: 0.85rem;
+  }
+
+  .estado-sistema {
+    font-size: 0.75rem;
+    padding: 2px 6px;
+  }
+
+  .acciones-expandidas {
+    padding: 15px 0;
+    gap: 12px;
+  }
+
+  .btn-cliente {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+  }
+
+  .acciones-expandir {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .btn-desplegar {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* ========================================= */
+  /* ===== 6. PIE DE PÁGINA (FOOTER) ===== */
+  /* ========================================= */
+
+  .pie-pagina {
+    padding: 30px 15px;
+    margin-top: 80px;
+  }
+
+  .contenedor-pie {
+    gap: 20px; /* Reduce gap between columns */
+    max-width: 1100px;
+  }
+
+  .columna-pie {
+    min-width: 180px; /* Smaller minimum width */
+  }
+
+  .columna-info .texto-logo {
+    font-size: 1.3rem;
+  }
+
+  .columna-info .slogan {
+    font-size: 0.85rem;
+  }
+
+  .columna-pie h4 {
+    font-size: 1rem;
+  }
+
+  .columna-pie a {
+    font-size: 0.85rem;
+  }
+
+  .derechos-de-autor p {
+    font-size: 0.75rem;
+  }
+}

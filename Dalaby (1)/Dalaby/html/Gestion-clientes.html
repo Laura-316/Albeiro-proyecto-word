@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Principal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/Gestion-cliente.css">
+    <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet"> <!--FUENTE EN CURSIVA QUE DICE DALABY-->
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700;1,800;1,900&display=swap" rel="stylesheet"> <!--FUENTE DE LOS LÑINKEABLES-->
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC:wght@400..700&display=swap" rel="stylesheet"><!--FUENTE DE EL SLOGAN-->
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet"><!--FUENTE DE EÑ H1 -->
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="encabezado-principal">
+        <div class="logo">
+            <div class="logo-imagen"></div>
+            <span class="texto-logo">Dalaby</span>
+        </div>
+        <nav class="enlaces-navegacion">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            <a href="#">Administración</a>
+        </nav>
+    </header>
+
+    <div class="encabezado-panel">
+        <div class="contenido-panel">
+            <div class="centro-administracion">
+                <i class="fas fa-user-tie"></i>
+                <span>Centro de Administración</span>
+            </div>
+            <h1 class="titulo-panel">Panel de Control Ejecutivo</h1>
+            <p class="subtitulo-panel">Gestiona todos los aspectos de tu empresa desde un solo lugar. Control total de operaciones, clientes y proyectos.</p>
+            <div class="info-usuario">
+                <div>
+                    <span class="nombre-usuario">Habbleybdy Castrillón</span><br>
+                    <span class="rol-usuario">Administradora General</span>
+                </div>
+                <div class="info-version">
+                    <span class="nombre-usuario">Dashboard V2.0</span><br>
+                    <span class="rol-usuario">Sistema Actualizado</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-nav-panel">
+    <nav class="nav-panel">
+        <a href="Panel-inicio.html" class="item-nav ">
+            <i class="fas fa-home"></i> Panel Principal
+        </a>
+        <a href="Gestion-clientes.html" class="item-nav activo">
+            <i class="fas fa-users"></i> Gestión de Clientes
+        </a>
+        <a href="equipo-tecnico.html" class="item-nav">
+            <i class="fas fa-user-friends"></i> Equipo Técnico
+        </a>
+        <a href="control-proyectos.html" class="item-nav">
+            <i class="fas fa-project-diagram"></i> Control de Proyectos
+        </a>
+        <a href="analisis-reportes.html" class="item-nav">
+            <i class="fas fa-chart-bar"></i> Análisis y Reportes
+        </a>
+        <a href="configuracion.html" class="item-nav">
+            <i class="fas fa-cogs"></i> Configuración
+        </a>
+    </nav>
+</div>    
+
+    <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+    <main class="contenedor-principal">         
+        <!-- Encabezado de la sección clientes -->         
+        <div class="encabezado-contenido">             
+            <div class="texto-encabezado">                 
+                <h2 class="titulo-seccion">Gestión de Clientes</h2>                 
+                <span class="subtitulo-seccion">4 clientes registrados</span>             
+            </div>  
+
+            <!-- Botón para agregar nuevo cliente -->           
+            <a href="#" class="btn-nuevo-cliente">                 
+                <i class="fas fa-plus"></i> Nuevo Cliente             
+            </a>         
+        </div>             
+
+        <!-- ===================== FILTRO Y LISTADO DE CLIENTES ===================== -->
+        <div class="seccion-filtro-y-clientes">   
+
+            <!-- Barra de búsqueda y filtros -->               
+            <section class="barra-busqueda-filtro">                 
+                <div class="contenedor-busqueda">                     
+                    <input type="text" placeholder="Buscar por nombre, contacto o email..." class="input-busqueda">                     
+                    <i class="fas fa-search icono-busqueda"></i>                 
+                </div>                 
+                <div class="contenedor-filtro">                     
+                    <input type="radio" id="filtro-todos" name="estado-filtro" checked>                     
+                    <label for="filtro-todos" class="opcion-filtro">Todos los estados</label>  
+
+                    <input type="radio" id="filtro-activos" name="estado-filtro">                     
+                    <label for="filtro-activos" class="opcion-filtro">Activos</label>  
+
+                    <input type="radio" id="filtro-inactivos" name="estado-filtro">                     
+                    <label for="filtro-inactivos" class="opcion-filtro">Inactivos</label>  
+
+                    <input type="radio" id="filtro-pendientes" name="estado-filtro">                     
+                    <label for="filtro-pendientes" class="opcion-filtro">Pendientes</label>                 
+                </div>             
+            </section>  
+    
+           
+            <!-- ===================== LISTADO DE CLIENTES ===================== -->
+            <section class="lista-clientes">  
+
+                <!-- Tarjeta de cliente ACTIVO -->
+                <div class="tarjeta-cliente activo">                     
+                    <div class="cabecera-tarjeta">                         
+                        <div class="info-nombre-estado">                             
+                            <h4>Empresa Industrial ABC</h4>                             
+                            <span class="estado activo">Activo</span>                         
+                        </div>  
+
+                        <!-- Acciones rápidas (editar/eliminar) -->                         
+                        <div class="acciones-cliente">                             
+                            <a href="#" class="btn-accion-editar"><i class="fas fa-edit"></i></a>                             
+                            <a href="#" class="btn-accion-borrar"><i class="fas fa-trash-alt"></i></a>                         
+                        </div>                     
+                    </div>  
+
+                    <!-- Información básica del cliente -->                     
+                    <div class="info-contacto-principal">                         
+                        <p><span>Contacto Principal:</span> Juan Carlos Mendoza</p>                         
+                        <p><span>Email:</span> jimendoza@empresaabc.com</p>                         
+                        <p><span>Teléfono:</span> +57 300 123 4567</p>                         
+                        <p><span>Sistemas:</span> 3 instalados</p>                     
+                    </div>  
+
+                    <!-- Información adicional -->                     
+                    <div class="info-adicional-wrapper">                         
+                        <div class="item-info">                             
+                            <span class="etiqueta-info">Fecha de Ingreso:</span>                             
+                            <span class="valor-info">2023-05-15</span>                         
+                        </div>                         
+                        <div class="item-info">                             
+                            <span class="etiqueta-info">Último Mantenimiento:</span>                             
+                            <span class="valor-info">2024-11-15</span>                         
+                        </div>                         
+                        <div class="item-info">                             
+                            <span class="etiqueta-info">Próximo Mantenimiento:</span>                             
+                            <span class="valor-info">2024-12-15</span>                         
+                        </div>                         
+                        <div class="item-info">                             
+                            <span class="etiqueta-info">Total Facturado:</span>                             
+                            <span class="valor-info monto-facturado">$445,000</span>                         
+                        </div>                     
+                    </div>  
+
+                    <!-- Información expandible (oculta por defecto) -->                     
+                    <div class="detalles-ocultos">                         
+                        <div class="info-desplegable">                             
+                            <h5>Información de Contacto</h5>                             
+                            <p><strong>Dirección:</strong> Zona Industrial Norte, Bogotá</p>                             
+                            <p><strong>Email:</strong> jimendoza@empresaabc.com</p>                             
+                            <p><strong>Teléfono:</strong> +57 300 123 4567</p>                         
+                        </div>  
+
+                        <!-- Sistemas asociados -->                         
+                        <div class="sistemas-instalados">                             
+                            <h5>Sistemas Instalados</h5>                             
+                            <div class="sistema-item">                                 
+                                <p>Sistema Principal - Edificio A</p>                                 
+                                <span class="estado-sistema operativo">Operativo</span>                             
+                            </div>                             
+                            <div class="sistema-item">                                 
+                                <p>Sistema Secundario - Edificio B</p>                                 
+                                <span class="estado-sistema mantenimiento">Mantenimiento</span>                             
+                            </div>                             
+                            <div class="sistema-item">                                 
+                                <p>Sistema de Emergencia - Almacén</p>                                 
+                                <span class="estado-sistema operativo">Operativo</span>                             
+                            </div>                         
+                        </div>  
+
+                        <!-- Acciones extendidas -->                         
+                        <div class="acciones-expandidas">                             
+                            <a href="#" class="btn-cliente">Ver Portal Cliente</a>                             
+                            <a href="#" class="btn-cliente">Programar Mantenimiento</a>                             
+                            <a href="#" class="btn-cliente">Generar Factura</a>                             
+                            <a href="#" class="btn-cliente">Historial Completo</a>                         
+                        </div>                     
+                    </div>  
+
+                    <!-- Botón para desplegar más información -->                     
+                    <div class="acciones-expandir">                         
+                        <a href="#" class="btn-desplegar"><i class="fas fa-chevron-down"></i></a>                     
+                    </div>                 
+                </div>  
+    
+                <div class="tarjeta-cliente activo">
+
+                    <div class="cabecera-tarjeta">
+                        <div class="info-nombre-estado">
+                            <h4>Fábrica XYZ Ltda.</h4>
+                            <span class="estado activo">Activo</span>
+                        </div>
+                        <div class="acciones-cliente">
+                            <a href="#" class="btn-accion-editar"><i class="fas fa-edit"></i></a>
+                            <a href="#" class="btn-accion-borrar"><i class="fas fa-trash-alt"></i></a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="info-contacto-principal">
+                        <p><span>Contacto Principal:</span> María Elena García</p>
+                        <p><span>Email:</span> mgarcia@fabricaxyz.com</p>
+                        <p><span>Teléfono:</span> +57 310 987 6543</p>
+                        <p><span>Sistemas:</span> 2 instalados</p>
+                    </div>
+
+
+
+                    <div class="info-adicional-wrapper">
+                        <div class="item-info">
+                            <span class="etiqueta-info">Fecha de Ingreso:</span>
+                            <span class="valor-info">2023-12-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Último Mantenimiento:</span>
+                            <span class="valor-info">2024-01-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Próximo Mantenimiento:</span>
+                            <span class="valor-info">2024-02-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Total Facturado:</span>
+                            <span class="valor-info monto-facturado">$445,000</span>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="detalles-ocultos">
+                        <div class="info-desplegable">
+                            <h5>Información de Contacto</h5>
+                            <p><strong>Dirección:</strong> Zona Industrial Norte, Medellin</p>
+                            <p><strong>Email:</strong> mgardoza@empresxyz.com</p>
+                            <p><strong>Teléfono:</strong> +57 310 987 6543</p>
+                        </div>
+                        <div class="sistemas-instalados">
+                            <h5>Sistemas Instalados</h5>
+                            <div class="sistema-item">
+                                <p>Sistema de Recolección Principal</p>
+                                <span class="estado-sistema operativo">Operativo</span>
+                            </div>
+                            <div class="sistema-item">
+                                <p>Sistema de Emergencia</p>
+                                <span class="estado-sistema mantenimiento">Mantenimiento</span>
+                            </div>
+                        </div>
+
+                        <div class="acciones-expandidas">
+                            <a href="#" class="btn-cliente">Ver Portal Cliente</a>
+                            <a href="#" class="btn-cliente">Programar Mantenimiento</a>
+                            <a href="#" class="btn-cliente">Generar Factura</a>
+                            <a href="#" class="btn-cliente">Historial Completo</a>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="acciones-expandir">
+                        <a href="#" class="btn-desplegar"><i class="fas fa-chevron-down"></i></a>
+                    </div>
+                </div>
+
+                <div class="tarjeta-cliente inactivo">
+                    <div class="cabecera-tarjeta">
+                        <div class="info-nombre-estado">
+                            <h4>Corporación DEF S.A.S.</h4>
+                            <span class="estado inactivo">Inactivo</span>
+                        </div>
+                        <div class="acciones-cliente">
+                            <a href="#" class="btn-accion-editar"><i class="fas fa-edit"></i></a>
+                            <a href="#" class="btn-accion-borrar"><i class="fas fa-trash-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="info-contacto-principal">
+                        <p><span>Contacto Principal:</span>Carlos Alberto Ruiz</p>
+                        <p><span>Email:</span> cruiz@corporaciondef.com</p>
+                        <p><span>Teléfono:</span> +57 320 456 7890</p>
+                        <p><span>Sistemas:</span> 2 instalados</p>
+                    </div>
+                    <div class="info-adicional-wrapper">
+                        <div class="item-info">
+                            <span class="etiqueta-info">Fecha de Ingreso:</span>
+                            <span class="valor-info">2023-05-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Último Mantenimiento:</span>
+                            <span class="valor-info">2024-11-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Próximo Mantenimiento:</span>
+                            <span class="valor-info">2024-12-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Total Facturado:</span>
+                            <span class="valor-info monto-facturado">$445,000</span>
+                        </div>
+                    </div>
+                    <div class="detalles-ocultos">
+                        <div class="info-desplegable">
+                            <h5>Información de Contacto</h5>
+                            <p><strong>Dirección:</strong> Centro Industrial, Medellin</p>
+                            <p><strong>Email:</strong> cruiz@corporaciondefend.com</p>
+                            <p><strong>Teléfono:</strong> +57 320 456 7890</p>
+                        </div>
+                        <div class="sistemas-instalados">
+                            <h5>Sistemas Instalados</h5>
+                            <div class="sistema-item">
+                                <p>Sistema Único - Planta Principal</p>
+                                <span class="estado-sistema inactivo">Requiere Atención</span>
+                            </div>
+                            <div class="sistema-item">
+                                <p>Sistema Único - Planta Secundaria</p>
+                                <span class="estado-sistema mantenimiento"> Mantenimiento </span>
+                            </div>
+                        </div>
+                        <div class="acciones-expandidas">
+                            <a href="#" class="btn-cliente">Ver Portal Cliente</a>
+                            <a href="#" class="btn-cliente">Programar Mantenimiento</a>
+                            <a href="#" class="btn-cliente">Generar Factura</a>
+                            <a href="#" class="btn-cliente">Historial Completo</a>
+                        </div>
+                    </div>
+                    <div class="acciones-expandir">
+                        <a href="#" class="btn-desplegar"><i class="fas fa-chevron-down"></i></a>
+                    </div>
+                </div>
+    
+                <div class="tarjeta-cliente pendiente">
+                    <div class="cabecera-tarjeta">
+                        <div class="info-nombre-estado">
+                            <h4>Industrias GHI</h4>
+                            <span class="estado pendiente">Pendiente</span>
+                        </div>
+                        <div class="acciones-cliente">
+                            <a href="#" class="btn-accion-editar"><i class="fas fa-edit"></i></a>
+                            <a href="#" class="btn-accion-borrar"><i class="fas fa-trash-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="info-contacto-principal">
+                        <p><span>Contacto Principal:</span> Ana Sofía López</p>
+                        <p><span>Email:</span> saalopez@industriasghi.com</p>
+                        <p><span>Teléfono:</span> +57 350 789 0123</p>
+                        <p><span>Sistemas:</span> 4 instalados</p>
+                    </div>
+                    <div class="info-adicional-wrapper">
+                        <div class="item-info">
+                            <span class="etiqueta-info">Fecha de Ingreso:</span>
+                            <span class="valor-info">2023-05-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Último Mantenimiento:</span>
+                            <span class="valor-info">2024-11-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Próximo Mantenimiento:</span>
+                            <span class="valor-info">2024-12-15</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="etiqueta-info">Total Facturado:</span>
+                            <span class="valor-info monto-facturado">$4.445,000</span>
+                        </div>
+                    </div>
+                    <div class="detalles-ocultos">
+                        <div class="info-desplegable">
+                            <h5>Información de Contacto</h5>
+                            <p><strong>Dirección:</strong> Parque Industrial, Medellin</p>
+                            <p><strong>Email:</strong> saalopez@industriasghi.com</p>
+                            <p><strong>Teléfono:</strong> +57 350 789 0123</p>
+                        </div>
+                        <div class="sistemas-instalados">
+                            <h5>Sistemas Instalados</h5>
+                            <div class="sistema-item">
+                                <p>Sistema A - Edificio Principal</p>
+                                <span class="estado-sistema operativo">Operativo</span>
+                            </div>
+                            <div class="sistema-item">
+                                <p>Sistema B - Edificio Secundario</p>
+                                <span class="estado-sistema mantenimiento">Mantenimiento</span>
+                            </div>
+                            <div class="sistema-item">
+                                <p>Sistema C - Almacén Norte</p>
+                                <span class="estado-sistema mantenimiento">Mantenimiento</span>
+                            </div>
+                            <div class="sistema-item">
+                                <p>Sistema D - Almacén Sur</p>
+                                <span class="estado-sistema operativo">Operativo</span>
+                            </div>
+                        </div>
+                        <div class="acciones-expandidas">
+                            <a href="#" class="btn-cliente">Ver Portal Cliente</a>
+                            <a href="#" class="btn-cliente">Programar Mantenimiento</a>
+                            <a href="#" class="btn-cliente">Generar Factura</a>
+                            <a href="#" class="btn-cliente">Historial Completo</a>
+                        </div>
+                    </div>
+                    <div class="acciones-expandir">
+                        <a href="#" class="btn-desplegar"><i class="fas fa-chevron-down"></i></a>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+      <!-- ===================== PIE DE PÁGINA ===================== -->
+    <footer class="pie-pagina">         
+        <div class="contenedor-pie">             
+
+            <!-- Columna de información general -->             
+            <div class="columna-pie columna-info">                 
+                <div class="logo">                     
+                    <div class="logo-imagen"></div>                     
+                    <span class="texto-logo">Dalaby</span>                 
+                </div>                 
+                <p class="slogan">Especialistas en monitoreo e instalación de sistemas de agua y lluvias para la industria. Soluciones eficientes y sostenibles para tu negocio.</p>             
+            </div>  
+
+            <!-- Columna de servicios -->             
+            <div class="columna-pie columna-servicios">                 
+                <h4>Servicios</h4>                 
+                <ul>                     
+                    <li><a href="#">Instalación de Sistemas</a></li>                     
+                    <li><a href="#">Mantenimiento Preventivo</a></li>                     
+                    <li><a href="#">Reparaciones</a></li>                     
+                    <li><a href="#">Consultoría</a></li>                 
+                </ul>             
+            </div>  
+
+            <!-- Columna de contacto -->             
+            <div class="columna-pie columna-contacto">                 
+                <h4>Contacto</h4>                 
+                <ul>                     
+                    <li><a href="#"><span>+57 (1) 234-5678</span></a></li>                     
+                    <li><a href="#"><span>info@dalaby.com</span></a></li>                     
+                    <li><a href="#"><span>Bogotá, Colombia</span></a></li>                 
+                </ul>             
+            </div>         
+        </div>  
+
+        <!-- Derechos de autor -->         
+        <div class="derechos-de-autor">             
+            <p>© 2024 Dalaby. Todos los derechos reservados.</p>         
+        </div>     
+    </footer>          
+
+
+
+    <!-- Script JS externo -->     
+    <script src="../js/gestion-cliente.js"></script> 
+
+</body> 
+
+</html>

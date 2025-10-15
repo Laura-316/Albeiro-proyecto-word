@@ -1,0 +1,180 @@
+/* ========================================================= */
+/* ESTILOS DE LOGIN Y REGISTRO MINIMALISTA */
+/* ========================================================= */
+
+/* Estilos de la página de Login/Registro */
+.login-body {
+    /* Asegura que el cuerpo del login ocupe toda la altura */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f8f8f8; /* Fondo muy claro para el minimalismo */
+}
+
+.login-header {
+    /* Mantiene tu estilo de header, pero lo alinea al centro o al inicio */
+    width: 100%;
+    justify-content: center; /* Centra el logo en la página de login */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.login-header .logo {
+    /* Sobrescribe el margen excesivo que tenías en el header principal */
+    margin-right: 0; 
+}
+
+.login-main {
+    flex-grow: 1; /* Permite que el main ocupe el espacio restante */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Contenedor principal del formulario */
+.form-container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px; /* Tamaño moderado */
+    padding-bottom: 30px;
+    overflow: hidden; /* Oculta el desbordamiento de las pestañas */
+}
+
+/* --- Pestañas (Tabs) --- */
+.tabs {
+    display: flex;
+    width: 100%;
+    border-bottom: 2px solid #eee;
+}
+
+.tab-button {
+    flex: 1;
+    padding: 15px 10px;
+    border: none;
+    background-color: transparent;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #888;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    font-family: 'Alegreya SC', serif;
+}
+
+.tab-button:hover {
+    color: #4d6656;
+}
+
+.tab-button.active {
+    color: #4d6656; /* Color primario */
+    border-bottom: 3px solid #4d6656; /* Indicador activo */
+}
+
+/* --- Contenido del Formulario --- */
+.form-content {
+    padding: 30px;
+    display: none; /* Oculto por defecto */
+    animation: fadeIn 0.5s;
+}
+
+.form-content.active {
+    display: block; /* Se muestra al estar activo */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-form h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Grupos de Entrada */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px;
+    transition: border-color 0.3s;
+    background-color: #fafafa;
+}
+
+.input-wrapper:focus-within {
+    border-color: #4d6656;
+    box-shadow: 0 0 0 1px #4d6656;
+}
+
+.input-wrapper .icon {
+    color: #999;
+    margin-right: 10px;
+    font-size: 1.1em;
+}
+
+.input-wrapper input {
+    border: none;
+    padding: 5px 0;
+    font-size: 1em;
+    flex-grow: 1;
+    background-color: transparent;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+}
+
+/* Botón de Envío */
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4d6656; /* Tu color principal */
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #3b5042;
+    transform: translateY(-1px);
+}
+
+/* Enlace de Olvido de Contraseña */
+.forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #5F7D6A;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.forgot-password:hover {
+    color: #333;
+}

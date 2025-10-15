@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Principal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/Configuracion.css">
+  <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="encabezado-principal">
+  <div class="logo">
+    <div class="logo-imagen"></div>
+    <span class="texto-logo">Dalaby</span>
+  </div>
+  <nav class="enlaces-navegacion">
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+    <a href="#">Administración</a>
+  </nav>
+</header>
+
+<div class="encabezado-panel">
+  <div class="contenido-panel">
+    <div class="centro-administracion">
+      <i class="fas fa-user-tie"></i>
+      <span>Centro de Administración</span>
+    </div>
+    <h1 class="titulo-panel">Panel de Control Ejecutivo</h1>
+    <p class="subtitulo-panel">Gestiona todos los aspectos de tu empresa desde un solo lugar. Control total de operaciones, clientes y proyectos.</p>
+    <div class="info-usuario">
+      <div>
+        <span class="nombre-usuario">Habbleybdy Castrillón</span><br>
+        <span class="rol-usuario">Administradora General</span>
+      </div>
+      <div class="info-version">
+        <span class="nombre-usuario">Dashboard V2.0</span><br>
+        <span class="rol-usuario">Sistema Actualizado</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor-nav-panel">
+  <nav class="nav-panel">
+    <a href="Panel-inicio.html" class="item-nav"><i class="fas fa-home"></i> Panel Principal</a>
+    <a href="Gestion-clientes.html" class="item-nav"><i class="fas fa-users"></i> Gestión de Clientes</a>
+    <a href="equipo-tecnico.html" class="item-nav"><i class="fas fa-user-friends"></i> Equipo Técnico</a>
+    <a href="control-proyectos.html" class="item-nav"><i class="fas fa-project-diagram"></i> Control de Proyectos</a>
+    <a href="analisis-reportes.html" class="item-nav"><i class="fas fa-chart-bar"></i> Análisis y Reportes</a>
+    <a href="configuracion.html" class="item-nav activo"><i class="fas fa-cogs"></i> Configuración</a>
+  </nav>
+</div>
+
+
+<main class="container">
+  <aside class="sidebar">
+    <ul>
+      <li class="active"><i class="fas fa-cog"></i> General</li>
+      <li><i class="fas fa-users-cog"></i> Usuarios</li>
+      <li><i class="fas fa-bell"></i> Notificaciones</li>
+      <li><i class="fas fa-database"></i> Respaldos</li>
+      <li><i class="fas fa-shield-alt"></i> Seguridad</li>
+      <li><i class="fas fa-plug"></i> Integraciones</li>
+    </ul>
+  </aside>
+
+  <section class="main-content">
+    <h2>Configuración General</h2>
+    <form>
+      <div class="form-group">
+        <label for="empresa">Nombre de la Empresa</label>
+        <input type="text" id="empresa" value="Dalaby - Sistemas de Recolección">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Principal</label>
+        <input type="email" id="email" value="contacto@dalaby.com">
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Teléfono Principal</label>
+        <input type="text" id="telefono" value="+57 300 123 4567">
+      </div>
+
+      <div class="form-group">
+        <label for="zona">Zona Horaria</label>
+        <select id="zona">
+          <option selected>América/Bogotá (GMT-5)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="direccion">Dirección</label>
+        <textarea id="direccion">Calle 123 #45-67, Zona Industrial Norte, Bogotá, Colombia</textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="idioma">Idioma del Sistema</label>
+        <select id="idioma">
+          <option selected>Español</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="moneda">Moneda</label>
+        <select id="moneda">
+          <option selected>Peso Colombiano (COP)</option>
+        </select>
+      </div>
+
+      <button type="submit">Guardar Cambios</button>
+    </form>
+  </section>
+</main>
+
+</body>
+</html>

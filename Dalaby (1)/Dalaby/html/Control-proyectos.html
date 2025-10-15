@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Proyectos - Dalaby</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/Control-proyectos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="encabezado-principal">
+        <div class="logo">
+            <div class="logo-imagen"></div>
+            <span class="texto-logo">Dalaby</span>
+        </div>
+        <nav class="enlaces-navegacion">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            <a href="#">Administración</a>
+        </nav>
+    </header>
+
+    <div class="encabezado-panel">
+        <div class="contenido-panel">
+            <div class="centro-administracion">
+                <i class="fas fa-user-tie"></i>
+                <span>Centro de Administración</span>
+            </div>
+            <h1 class="titulo-panel">Panel de Control Ejecutivo</h1>
+            <p class="subtitulo-panel">Gestiona todos los aspectos de tu empresa desde un solo lugar. Control total de operaciones, clientes y proyectos.</p>
+            <div class="info-usuario">
+                <div>
+                    <span class="nombre-usuario">Habbleybdy Castrillón</span><br>
+                    <span class="rol-usuario">Administradora General</span>
+                </div>
+                <div class="info-version">
+                    <span class="nombre-usuario">Dashboard V2.0</span><br>
+                    <span class="rol-usuario">Sistema Actualizado</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-nav-panel">
+        <nav class="nav-panel">
+            <a href="Panel-inicio.html" class="item-nav">
+                <i class="fas fa-home"></i> Panel Principal
+            </a>
+            <a href="Gestion-clientes.html" class="item-nav">
+                <i class="fas fa-users"></i> Gestión de Clientes
+            </a>
+            <a href="equipo-tecnico.html" class="item-nav">
+                <i class="fas fa-user-friends"></i> Equipo Técnico
+            </a>
+            <a href="control-proyectos.html" class="item-nav activo">
+                <i class="fas fa-project-diagram"></i> Control de Proyectos
+            </a>
+            <a href="analisis-reportes.html" class="item-nav">
+                <i class="fas fa-chart-bar"></i> Análisis y Reportes
+            </a>
+            <a href="configuracion.html" class="item-nav">
+                <i class="fas fa-cogs"></i> Configuración
+            </a>
+        </nav>
+    </div>
+
+    <main class="seccion-principal">
+        <section class="section-gestion-proyectos">
+            <div class="cabecera-principal">
+                <div>
+                    <h2 class="titulo-gestor">Gestión de Proyectos</h2>
+                    <p class="subtitulo-gestor">4 proyectos en total</p>
+                </div>
+                <a href="#" class="btn-nuevo-proyecto">
+                    <i class="fas fa-plus"></i> Nuevo Proyecto
+                </a>
+            </div>
+
+            <div class="panel-contenedor">
+                <div class="tarjeta-indicadores">
+                    <div class="info-indicadores">
+                        <span class="numero-indicadores">4</span>
+                        <p class="nombre-indicadores">Total Proyectos</p>
+                    </div>
+                    <div class="icono-indicadores" style="background-color: #5d83a1;">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                </div>
+                <div class="tarjeta-indicadores">
+                    <div class="info-indicadores">
+                        <span class="numero-indicadores">2</span>
+                        <p class="nombre-indicadores">En Progreso</p>
+                    </div>
+                    <div class="icono-indicadores" style="background-color: #f6c06a;">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                </div>
+                <div class="tarjeta-indicadores">
+                    <div class="info-indicadores">
+                        <span class="numero-indicadores">1</span>
+                        <p class="nombre-indicadores">Completados</p>
+                    </div>
+                    <div class="icono-indicadores" style="background-color: #5c8e81;">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                </div>
+                <div class="tarjeta-indicadores">
+                    <div class="info-indicadores">
+                        <span class="numero-indicadores">$143,500</span>
+                        <p class="nombre-indicadores">Presupuesto Total</p>
+                    </div>
+                    <div class="icono-indicadores" style="background-color: #925c8e;">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                </div>
+            </div>
+
+            <section class="section-proyectos-filtros">
+                <div class="barra-filtros">
+                    <input type="text" class="campo-busqueda" placeholder="Filtrar por estado">
+                    <select class="select-filtro">
+                        <option>Todos los proyectos</option>
+                        <option>En progreso</option>
+                        <option>Completados</option>
+                        <option>Pendientes</option>
+                    </select>
+                </div>
+            </section>
+        
+       <div class="lista-proyectos">
+      <div class="tarjeta-proyecto-wrapper">
+    <div class="tarjeta-proyecto">
+        <div class="seccion-principal-card">
+            <div class="info-principal-proyecto">
+                <div class="nombre-proyecto-cliente">
+                    <span class="nombre-proyecto">Sistema Principal - Empresa ABC</span>
+                    <div class="estado-proyecto progreso">En Progreso</div>
+                </div>
+                <div class="descripcion-proyecto">
+                    <p>Instalación de sistema de recolección de aguas lluvias con capacidad de 5000L/min</p>
+                </div>
+                <div class="detalles-proyecto">
+                    <span class="info-empresa"><i class="fas fa-building"></i> Empresa Industrial ABC</span>
+                    <span class="info-ubicacion"><i class="fas fa-map-marker-alt"></i> Zona Industrial Norte, Bogotá</span>
+                    <span class="info-tecnico"><i class="fas fa-user-circle"></i> Ing. Carlos Ruiz</span>
+                </div>
+            </div>
+        </div>
+        <i class="fas fa-chevron-down icono-desplegable"></i>
+    </div>
+
+    <div class="seccion-visible-expandida">
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span>Progreso del Proyecto</span>
+                <span>75%</span>
+            </div>
+            <div class="barra-progreso">
+                <div class="barra-relleno" style="width: 75%;"></div>
+            </div>
+        </div>
+        
+        <div class="detalles-financieros-fechas">
+            <div class="detalle-individual">
+                <p>Fecha Inicio</p>
+                <span class="fecha">2024-10-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Fecha Fin</p>
+                <span class="fecha">2024-12-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Presupuesto</p>
+                <span class="presupuesto">$45,000</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Gastado</p>
+                <span class="gastado">$33,750</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-detalle-proyecto">
+        <div class="secciones-adicionales">
+            <div class="seccion-lista-tareas">
+                <h4>Tareas del Proyecto</h4>
+                <ul class="lista-tareas">
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Diseño del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Adquisición de materiales</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de tuberías</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea progreso">En Progreso</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de bombas</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Pruebas del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="seccion-cronologia">
+                <h4>Cronología del Proyecto</h4>
+                <div class="linea-tiempo">
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #f6c06a;"></span>
+                        <div class="evento-texto">
+                            <p>Inicio del proyecto</p>
+                            <span>2024-10-15</span>
+                        </div>
+                    </div>
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #5c8e81;"></span>
+                        <div class="evento-texto">
+                            <p>Diseño aprobado</p>
+                            <span>2024-10-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="acciones-proyecto">
+            <a href="#" class="btn-accion">Editar Proyecto</a>
+            <a href="#" class="btn-accion">Ver Cronograma</a>
+            <a href="#" class="btn-accion">Generar Informe</a>
+            <a href="#" class="btn-accion">Asignar Técnico</a>
+        </div>
+    </div>
+</div>
+
+
+ <div class="tarjeta-proyecto-wrapper">
+    <div class="tarjeta-proyecto">
+        <div class="seccion-principal-card">
+            <div class="info-principal-proyecto">
+                <div class="nombre-proyecto-cliente">
+                    <span class="nombre-proyecto">Sistema Principal - Empresa ABC</span>
+                    <div class="estado-proyecto progreso">En Progreso</div>
+                </div>
+                <div class="descripcion-proyecto">
+                    <p>Instalación de sistema de recolección de aguas lluvias con capacidad de 5000L/min</p>
+                </div>
+                <div class="detalles-proyecto">
+                    <span class="info-empresa"><i class="fas fa-building"></i> Empresa Industrial ABC</span>
+                    <span class="info-ubicacion"><i class="fas fa-map-marker-alt"></i> Zona Industrial Norte, Bogotá</span>
+                    <span class="info-tecnico"><i class="fas fa-user-circle"></i> Ing. Carlos Ruiz</span>
+                </div>
+            </div>
+        </div>
+        <i class="fas fa-chevron-down icono-desplegable"></i>
+    </div>
+
+    <div class="seccion-visible-expandida">
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span>Progreso del Proyecto</span>
+                <span>75%</span>
+            </div>
+            <div class="barra-progreso">
+                <div class="barra-relleno" style="width: 75%;"></div>
+            </div>
+        </div>
+        
+        <div class="detalles-financieros-fechas">
+            <div class="detalle-individual">
+                <p>Fecha Inicio</p>
+                <span class="fecha">2024-10-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Fecha Fin</p>
+                <span class="fecha">2024-12-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Presupuesto</p>
+                <span class="presupuesto">$45,000</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Gastado</p>
+                <span class="gastado">$33,750</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-detalle-proyecto">
+        <div class="secciones-adicionales">
+            <div class="seccion-lista-tareas">
+                <h4>Tareas del Proyecto</h4>
+                <ul class="lista-tareas">
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Diseño del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Adquisición de materiales</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de tuberías</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea progreso">En Progreso</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de bombas</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Pruebas del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="seccion-cronologia">
+                <h4>Cronología del Proyecto</h4>
+                <div class="linea-tiempo">
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #f6c06a;"></span>
+                        <div class="evento-texto">
+                            <p>Inicio del proyecto</p>
+                            <span>2024-10-15</span>
+                        </div>
+                    </div>
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #5c8e81;"></span>
+                        <div class="evento-texto">
+                            <p>Diseño aprobado</p>
+                            <span>2024-10-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="acciones-proyecto">
+            <a href="#" class="btn-accion">Editar Proyecto</a>
+            <a href="#" class="btn-accion">Ver Cronograma</a>
+            <a href="#" class="btn-accion">Generar Informe</a>
+            <a href="#" class="btn-accion">Asignar Técnico</a>
+        </div>
+    </div>
+</div>
+
+
+ <div class="tarjeta-proyecto-wrapper">
+    <div class="tarjeta-proyecto">
+        <div class="seccion-principal-card">
+            <div class="info-principal-proyecto">
+                <div class="nombre-proyecto-cliente">
+                    <span class="nombre-proyecto">Sistema Principal - Empresa ABC</span>
+                    <div class="estado-proyecto progreso">En Progreso</div>
+                </div>
+                <div class="descripcion-proyecto">
+                    <p>Instalación de sistema de recolección de aguas lluvias con capacidad de 5000L/min</p>
+                </div>
+                <div class="detalles-proyecto">
+                    <span class="info-empresa"><i class="fas fa-building"></i> Empresa Industrial ABC</span>
+                    <span class="info-ubicacion"><i class="fas fa-map-marker-alt"></i> Zona Industrial Norte, Bogotá</span>
+                    <span class="info-tecnico"><i class="fas fa-user-circle"></i> Ing. Carlos Ruiz</span>
+                </div>
+            </div>
+        </div>
+        <i class="fas fa-chevron-down icono-desplegable"></i>
+    </div>
+
+    <div class="seccion-visible-expandida">
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span>Progreso del Proyecto</span>
+                <span>75%</span>
+            </div>
+            <div class="barra-progreso">
+                <div class="barra-relleno" style="width: 75%;"></div>
+            </div>
+        </div>
+        
+        <div class="detalles-financieros-fechas">
+            <div class="detalle-individual">
+                <p>Fecha Inicio</p>
+                <span class="fecha">2024-10-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Fecha Fin</p>
+                <span class="fecha">2024-12-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Presupuesto</p>
+                <span class="presupuesto">$45,000</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Gastado</p>
+                <span class="gastado">$33,750</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-detalle-proyecto">
+        <div class="secciones-adicionales">
+            <div class="seccion-lista-tareas">
+                <h4>Tareas del Proyecto</h4>
+                <ul class="lista-tareas">
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Diseño del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Adquisición de materiales</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de tuberías</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea progreso">En Progreso</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de bombas</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Pruebas del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="seccion-cronologia">
+                <h4>Cronología del Proyecto</h4>
+                <div class="linea-tiempo">
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #f6c06a;"></span>
+                        <div class="evento-texto">
+                            <p>Inicio del proyecto</p>
+                            <span>2024-10-15</span>
+                        </div>
+                    </div>
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #5c8e81;"></span>
+                        <div class="evento-texto">
+                            <p>Diseño aprobado</p>
+                            <span>2024-10-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="acciones-proyecto">
+            <a href="#" class="btn-accion">Editar Proyecto</a>
+            <a href="#" class="btn-accion">Ver Cronograma</a>
+            <a href="#" class="btn-accion">Generar Informe</a>
+            <a href="#" class="btn-accion">Asignar Técnico</a>
+        </div>
+    </div>
+</div>
+
+
+
+ <div class="tarjeta-proyecto-wrapper">
+    <div class="tarjeta-proyecto">
+        <div class="seccion-principal-card">
+            <div class="info-principal-proyecto">
+                <div class="nombre-proyecto-cliente">
+                    <span class="nombre-proyecto">Sistema Principal - Empresa ABC</span>
+                    <div class="estado-proyecto progreso">En Progreso</div>
+                </div>
+                <div class="descripcion-proyecto">
+                    <p>Instalación de sistema de recolección de aguas lluvias con capacidad de 5000L/min</p>
+                </div>
+                <div class="detalles-proyecto">
+                    <span class="info-empresa"><i class="fas fa-building"></i> Empresa Industrial ABC</span>
+                    <span class="info-ubicacion"><i class="fas fa-map-marker-alt"></i> Zona Industrial Norte, Bogotá</span>
+                    <span class="info-tecnico"><i class="fas fa-user-circle"></i> Ing. Carlos Ruiz</span>
+                </div>
+            </div>
+        </div>
+        <i class="fas fa-chevron-down icono-desplegable"></i>
+    </div>
+
+    <div class="seccion-visible-expandida">
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span>Progreso del Proyecto</span>
+                <span>75%</span>
+            </div>
+            <div class="barra-progreso">
+                <div class="barra-relleno" style="width: 75%;"></div>
+            </div>
+        </div>
+        
+        <div class="detalles-financieros-fechas">
+            <div class="detalle-individual">
+                <p>Fecha Inicio</p>
+                <span class="fecha">2024-10-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Fecha Fin</p>
+                <span class="fecha">2024-12-15</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Presupuesto</p>
+                <span class="presupuesto">$45,000</span>
+            </div>
+            <div class="detalle-individual">
+                <p>Gastado</p>
+                <span class="gastado">$33,750</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-detalle-proyecto">
+        <div class="secciones-adicionales">
+            <div class="seccion-lista-tareas">
+                <h4>Tareas del Proyecto</h4>
+                <ul class="lista-tareas">
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Diseño del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Adquisición de materiales</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea completado">Completado</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de tuberías</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea progreso">En Progreso</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Instalación de bombas</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                    <li class="tarea-item">
+                        <div class="tarea-info">
+                            <span class="nombre-tarea">Pruebas del sistema</span>
+                            <div class="barra-progreso-tarea">
+                                <div class="barra-relleno-tarea" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="estado-tarea pendiente">Pendiente</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="seccion-cronologia">
+                <h4>Cronología del Proyecto</h4>
+                <div class="linea-tiempo">
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #f6c06a;"></span>
+                        <div class="evento-texto">
+                            <p>Inicio del proyecto</p>
+                            <span>2024-10-15</span>
+                        </div>
+                    </div>
+                    <div class="evento-tiempo">
+                        <span class="evento-circulo" style="background-color: #5c8e81;"></span>
+                        <div class="evento-texto">
+                            <p>Diseño aprobado</p>
+                            <span>2024-10-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="acciones-proyecto">
+            <a href="#" class="btn-accion">Editar Proyecto</a>
+            <a href="#" class="btn-accion">Ver Cronograma</a>
+            <a href="#" class="btn-accion">Generar Informe</a>
+            <a href="#" class="btn-accion">Asignar Técnico</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+       
+</section>
+    </main>
+</body>
+<script src="../js/Control-proyectos.js"></script>
+</html>

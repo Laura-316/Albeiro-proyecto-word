@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tec-asignaciones</title>
+    <link rel="stylesheet" href="../CSS/tecasign.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="logo-imagen"></div>
+            <span class="texto-logo">Dalaby</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">INICIO</a></li>
+                <li><a href="#">NOSOTROS</a></li>
+                <li><a href="#">SERVICIOS</a></li>
+                <li><a href="#">CONTACTOS</a></li>
+                <li><a href="#">PANEL DE TECNICO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contenedor-portal-tecnico">
+        <div class="Portal-informacion">
+            <div class="portal-titulo-saludo">
+                <h1>PORTAL DE TECNICO</h1>
+                <p class="saludo">BIENVENIDO, INGENIERO GERARD WAYS</p>
+                <p class="jornada">QUE TENGAS UNA MUY BONITA JORNADA :)</p>
+            </div>
+            <div class="c-proxima-visita">
+                <p class="titulo-asignacion">PROXIMA ASIGNACION</p>
+                <p class="fecha-hora">Hoy, 9:15 AM - FABRICA XYZ</p>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="contenedor-botones-navegacion">
+            <a href="#tablero" class="boton-nav">
+                <i class="fas fa-th-large"></i> <span>DASHBOARD</span>
+            </a>
+            <a href="#asignaciones" class="boton-nav activo">
+                <i class="fas fa-briefcase"></i> <span>ASIGNACIONES</span>
+            </a>
+            <a href="#informes" class="boton-nav">
+                <i class="fas fa-file-alt"></i> <span>INFORMES</span>
+            </a>
+            <a href="#recursos" class="boton-nav">
+                <i class="fas fa-box"></i> <span>RECURSOS</span>
+            </a>
+        </div>
+
+        <section class="seccion-asignaciones">
+            <div class="encabezado">
+                <h2>Mis Asignaciones de Trabajo</h2>
+                <select class="filtro-desplegable">
+                    <option>Todas las asignaciones</option>
+                    <option>En Progreso</option>
+                    <option>Programadas</option>
+                    <option>Urgentes</option>
+                </select>
+            </div>
+        
+            <div class="tarjetas-resumen">
+                <div class="tarjeta total">
+                    <span>3</span>
+                    <p>Total Asignaciones</p>
+                </div>
+                <div class="tarjeta en-progreso">
+                    <span>1</span>
+                    <p>En Progreso</p>
+                </div>
+                <div class="tarjeta programadas">
+                    <span>1</span>
+                    <p>Programadas</p>
+                </div>
+                <div class="tarjeta urgente">
+                    <span>1</span>
+                    <p>Urgentes</p>
+                </div>
+            </div>
+
+            <div class="item-asignacion">
+                <div class="encabezado-asignacion">
+                    <h3>Empresa Industrial ABC</h3>
+                    <div class="etiquetas-estado">
+                        <span class="etiqueta-estado estado-en-progreso">En Progreso</span>
+                        <span class="etiqueta-estado estado-alta">Alta</span>
+                    </div>
+                </div>
+                <div class="detalles-asignacion">
+                    <p class="descripcion">Sistema Principal - Edificio A - Mantenimiento Preventivo</p>
+                    <p class="sub-descripcion">Mantenimiento preventivo mensual del sistema principal de recolección de aguas lluvias</p>
+                    <div class="grid-detalles">
+                        <div class="item-detalle">
+                            <span>Fecha y Hora:</span>
+                            <p>2024-11-20 - 09:00 AM</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Ubicación:</span>
+                            <p>Zona Industrial Norte</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Duración Estimada:</span>
+                            <p>4 horas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="acciones-asignacion">
+                    <button class="boton boton-completar">Completar</button>
+                    <button class="boton boton-detalles" onclick="toggleDetalles(this)">Ver Detalles</button>
+                </div>
+                <div class="detalles-extendidos">
+                    <div class="columna-izquierda">
+                        <div class="seccion-lista">
+                            <h3>Tareas a Realizar</h3>
+                            <ul>
+                                <li><input type="checkbox"> Inspección visual completa del sistema</li>
+                                <li><input type="checkbox"> Limpieza de rejillas y filtros</li>
+                                <li><input type="checkbox"> Revisión de bombas de drenaje</li>
+                                <li><input type="checkbox"> Verificación de sensores de nivel</li>
+                                <li><input type="checkbox"> Pruebas de funcionamiento</li>
+                                <li><input type="checkbox"> Documentación fotográfica</li>
+                            </ul>
+                        </div>
+                        <div class="seccion-lista">
+                            <h3>Materiales Necesarios</h3>
+                            <ul>
+                                <li><input type="checkbox"> Kit de limpieza especializado</li>
+                                <li><input type="checkbox"> Lubricantes para bombas</li>
+                                <li><input type="checkbox"> Herramientas de medición</li>
+                                <li><input type="checkbox"> Cámara para documentación</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="columna-derecha">
+                        <div class="seccion-informacion">
+                            <h3>Información de Contacto</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Ing. Roberto Méndez</strong></p>
+                                <p>+56 9 8765 4321</p>
+                                <p>roberto.mendez@empresaabc.cl</p>
+                            </div>
+                        </div>
+                        <div class="seccion-informacion">
+                            <h3>Ubicación</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Zona Industrial Norte</strong></p>
+                                <p>Av. Industrial 123, Zona Norte</p>
+                                <a href="#">Ver en Mapa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="item-asignacion">
+                <div class="encabezado-asignacion">
+                    <h3>Empresa Soluciones Acuáticas</h3>
+                    <div class="etiquetas-estado">
+                        <span class="etiqueta-estado estado-programada">Programada</span>
+                        <span class="etiqueta-estado estado-media">Media</span>
+                    </div>
+                </div>
+                <div class="detalles-asignacion">
+                    <p class="descripcion">Sistema de Monitoreo - Mantenimiento Trimestral</p>
+                    <p class="sub-descripcion">Verificación y calibración de sensores de flujo y nivel del sistema de monitoreo de tanques.</p>
+                    <div class="grid-detalles">
+                        <div class="item-detalle">
+                            <span>Fecha y Hora:</span>
+                            <p>2024-11-25 - 10:00 AM</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Ubicación:</span>
+                            <p>Parque Tecnológico Este</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Duración Estimada:</span>
+                            <p>3 horas</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="acciones-asignacion">
+                    <button class="boton boton-completar">Completar</button>
+                    <button class="boton boton-detalles" onclick="toggleDetalles(this)">Ver Detalles</button>
+                </div>
+                <div class="detalles-extendidos">
+                    <div class="columna-izquierda">
+                        <div class="seccion-lista">
+                            <h3>Tareas a Realizar</h3>
+                            <ul>
+                                <li><input type="checkbox"> Revisión de sensores de flujo</li>
+                                <li><input type="checkbox"> Limpieza de cabezales de sonda</li>
+                                <li><input type="checkbox"> Calibración de equipos de monitoreo</li>
+                                <li><input type="checkbox"> Pruebas de conexión de red</li>
+                                <li><input type="checkbox"> Actualización de firmware</li>
+                            </ul>
+                        </div>
+                        <div class="seccion-lista">
+                            <h3>Materiales Necesarios</h3>
+                            <ul>
+                                <li><input type="checkbox"> Kit de calibración de sensores</li>
+                                <li><input type="checkbox"> Computadora portátil con software</li>
+                                <li><input type="checkbox"> Herramientas básicas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="columna-derecha">
+                        <div class="seccion-informacion">
+                            <h3>Información de Contacto</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Gerente de Mantenimiento</strong></p>
+                                <p>+56 9 9876 5432</p>
+                                <p>gerencia@solucionesacuaticas.cl</p>
+                            </div>
+                        </div>
+                        <div class="seccion-informacion">
+                            <h3>Ubicación</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Parque Tecnológico Este</strong></p>
+                                <p>Calle 45 No. 78-90, Bodega 5</p>
+                                <a href="#">Ver en Mapa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="item-asignacion">
+                <div class="encabezado-asignacion">
+                    <h3>Empresa Soluciones Acuáticas</h3>
+                    <div class="etiquetas-estado">
+                        <span class="etiqueta-estado estado-programada">Programada</span>
+                        <span class="etiqueta-estado estado-media">Media</span>
+                    </div>
+                </div>
+                <div class="detalles-asignacion">
+                    <p class="descripcion">Sistema de Monitoreo - Mantenimiento Trimestral</p>
+                    <p class="sub-descripcion">Verificación y calibración de sensores de flujo y nivel del sistema de monitoreo de tanques.</p>
+                    <div class="grid-detalles">
+                        <div class="item-detalle">
+                            <span>Fecha y Hora:</span>
+                            <p>2024-11-25 - 10:00 AM</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Ubicación:</span>
+                            <p>Parque Tecnológico Este</p>
+                        </div>
+                        <div class="item-detalle">
+                            <span>Duración Estimada:</span>
+                            <p>3 horas</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="acciones-asignacion">
+                    <button class="boton boton-completar">Completar</button>
+                    <button class="boton boton-detalles" onclick="toggleDetalles(this)">Ver Detalles</button>
+                </div>
+                <div class="detalles-extendidos">
+                    <div class="columna-izquierda">
+                        <div class="seccion-lista">
+                            <h3>Tareas a Realizar</h3>
+                            <ul>
+                                <li><input type="checkbox"> Revisión de sensores de flujo</li>
+                                <li><input type="checkbox"> Limpieza de cabezales de sonda</li>
+                                <li><input type="checkbox"> Calibración de equipos de monitoreo</li>
+                                <li><input type="checkbox"> Pruebas de conexión de red</li>
+                                <li><input type="checkbox"> Actualización de firmware</li>
+                            </ul>
+                        </div>
+                        <div class="seccion-lista">
+                            <h3>Materiales Necesarios</h3>
+                            <ul>
+                                <li><input type="checkbox"> Kit de calibración de sensores</li>
+                                <li><input type="checkbox"> Computadora portátil con software</li>
+                                <li><input type="checkbox"> Herramientas básicas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="columna-derecha">
+                        <div class="seccion-informacion">
+                            <h3>Información de Contacto</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Gerente de Mantenimiento</strong></p>
+                                <p>+56 9 9876 5432</p>
+                                <p>gerencia@solucionesacuaticas.cl</p>
+                            </div>
+                        </div>
+                        <div class="seccion-informacion">
+                            <h3>Ubicación</h3>
+                            <div class="contenedor-informacion">
+                                <p><strong>Parque Tecnológico Este</strong></p>
+                                <p>Calle 45 No. 78-90, Bodega 5</p>
+                                <a href="#">Ver en Mapa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie columna-info">
+                <div class="logo">
+                    <div class="logo-imagen"></div>
+                    <span class="texto-logo">Dalaby</span>
+                </div>
+                <p class="slogan">Especialistas en monitoreo e instalación de sistemas de agua y lluvias para la industria. Soluciones eficientes y sostenibles para tu negocio.</p>
+            </div>
+    
+            <div class="columna-pie columna-servicios">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#">Instalación de Sistemas</a></li>
+                    <li><a href="#">Mantenimiento Preventivo</a></li>
+                    <li><a href="#">Reparaciones</a></li>
+                    <li><a href="#">Consultoría</a></li>
+                </ul>
+            </div>
+    
+            <div class="columna-pie columna-contacto">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="#"><span>+57 (1) 234-5678</span></a></li>
+                    <li><a href="#"><span>info@dalaby.com</span></a></li>
+                    <li><a href="#"><span>Bogotá, Colombia</span></a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="derechos-de-autor">
+            <p>© 2024 Dalaby. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../TECNICO.JS/board.js"></script>
+
+</body>
+</html>

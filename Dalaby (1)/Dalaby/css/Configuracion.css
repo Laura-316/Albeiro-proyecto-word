@@ -1,0 +1,682 @@
+/* ========================================= */
+/* ===== ESTILOS BASE Y GENERALES ===== */
+/* ========================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+
+
+
+
+
+/* ========================================= */
+/* ===== ENCABEZADO PRINCIPAL (NAVEGACIÓN SUPERIOR) ===== */
+/* ========================================= */
+.encabezado-principal {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    color: #2E2315;
+}
+
+.logo-imagen {
+    width: 50px;
+    height: 50px;
+    background-image: url('../imagenes/logo-removebg-preview.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.texto-logo {
+    margin-left: 10px;
+    color: #2E2315;
+    font-family: "Praise", cursive;
+}
+
+.enlaces-navegacion a {
+    text-decoration: none;
+    color: #2E2315;
+    margin: 0 15px;
+    font-size: 20px;
+    font-family: "Alegreya SC", serif;
+}
+
+
+
+
+
+
+/* ========================================= */
+/* ===== ENCABEZADO DEL PANEL DE CONTROL ===== */
+/* ========================================= */
+.encabezado-panel {
+    background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab);
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centro-administracion {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #2E2315;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.centro-administracion i {
+    margin-right: 8px;
+    color: #2E2315;
+}
+
+.titulo-panel {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 300;
+    color: #2E2315;
+    font-family: "Aclonica", sans-serif;
+}
+
+.subtitulo-panel {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #2E2315;
+}
+
+.info-usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #2E2315;
+}
+
+.info-usuario .nombre-usuario {
+    font-size: 18px;
+    font-weight: normal;
+    color: #2E2315;
+    font-family: "Russo One", sans-serif;
+}
+
+.info-usuario .rol-usuario {
+    font-style: italic;
+    color: #2E2315;
+}
+
+.info-usuario .info-version {
+    margin-left: 20px;
+}
+
+/* --- Encabezado del Panel --- */
+.encabezado-panel {
+    background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab);
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centro-administracion {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #2E2315;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.centro-administracion i {
+    margin-right: 8px;
+    color: #2E2315;
+}
+
+.titulo-panel {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 300;
+    color: #2E2315;
+    font-family: "Aclonica", sans-serif;
+}
+
+.subtitulo-panel {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #2E2315;
+}
+
+.info-usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #2E2315;
+}
+
+.info-usuario .nombre-usuario {
+    font-size: 18px;
+    font-weight: normal;
+    color: #2E2315;
+    font-family: "Russo One", sans-serif;
+}
+
+.info-usuario .rol-usuario {
+    font-style: italic;
+    color: #2E2315;
+}
+
+.info-usuario .info-version {
+    margin-left: 20px;
+}
+
+
+
+
+
+
+/* --- Navegación del Panel --- */
+.contenedor-nav-panel {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0 20px;
+}
+
+.nav-panel {
+    display: flex;
+    margin-left: 130px;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    color: #4a4a4a
+}
+
+.item-nav {
+    padding: 15px 20px;
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.item-nav i {
+    margin-right: 8px;
+}
+
+.item-nav.activo {
+    color: #fff;
+    background-color: #5F7D6A;
+    border-radius: 5px 5px 0 0;
+    font-weight: bold;
+}
+
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 60px; /* espacio a la derecha e izquierda */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px; /* menos ancho */
+  min-height: 360px; /* más corto */
+  padding: 10px auto;
+  border-radius: 10px;
+  align-self: flex-start; /* no estira toda la altura */
+}
+
+.sidebar h2 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.sidebar p {
+  font-size: 13px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #444;
+  transition: background 0.2s ease;
+}
+
+.sidebar ul li:hover {
+  background: #f0f0f0;
+}
+
+.sidebar ul li.active {
+  background: #5c7c65;
+  color: #fff;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  max-width: 750px; /* más ancho que la izquierda */
+  min-height: 430px; /* un poco más largo */
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.main-content h2 {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 18px;
+}
+
+/* Form */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+input, select, textarea {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 60px;
+}
+
+/* Botón */
+button {
+  grid-column: span 2;
+  padding: 10px;
+  background: #5c7c65;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #4b6653;
+}
+
+
+/* Media Query for Laptops (1024px to 1440px) */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  /* ========================================= */
+  /* ===== 1. ESTILOS BASE Y GENERALES ===== */
+  /* ========================================= */
+  body {
+    font-size: 14px; /* Slightly smaller base font size */
+  }
+
+  /* ========================================= */
+  /* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+  /* ========================================= */
+
+  /* Encabezado Principal */
+  .encabezado-principal {
+    padding: 8px 15px; /* Reduce padding */
+  }
+
+  .logo {
+    font-size: 32px; /* Smaller logo font */
+  }
+
+  .logo-imagen {
+    width: 40px;
+    height: 40px; /* Smaller logo image */
+  }
+
+  .texto-logo {
+    margin-left: 8px;
+    font-size: 1.8rem; /* Adjust logo text size */
+  }
+
+  .enlaces-navegacion a {
+    font-size: 18px; /* Smaller navigation links */
+    margin: 0 10px; /* Reduce spacing */
+  }
+
+  /* Encabezado del Panel */
+  .encabezado-panel {
+    padding: 70px 15px; /* Reduce padding */
+  }
+
+  .titulo-panel {
+    font-size: 28px; /* Smaller panel title */
+  }
+
+  .subtitulo-panel {
+    font-size: 14px;
+  }
+
+  .centro-administracion {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .info-usuario {
+    font-size: 13px;
+    margin-top: 25px;
+  }
+
+  .info-usuario .nombre-usuario {
+    font-size: 16px;
+  }
+
+  .info-usuario .info-version {
+    margin-left: 15px;
+  }
+
+  /* Navegación del Panel */
+  .contenedor-nav-panel {
+    padding: 0 15px;
+  }
+
+  .nav-panel {
+    padding: 0 60px; /* Reduce padding */
+  }
+
+  .item-nav {
+    font-size: 13px; /* Smaller nav items */
+    padding: 12px 15px;
+  }
+
+  /* ========================================= */
+  /* ===== 3. CONTENEDOR PRINCIPAL Y SIDEBAR ===== */
+  /* ========================================= */
+  .container {
+    padding: 30px 50px; /* Reduce padding */
+    gap: 25px;
+  }
+
+  .sidebar {
+    width: 220px; /* Slightly narrower */
+    min-height: 320px; /* Shorter */
+    padding: 8px auto;
+  }
+
+  .sidebar h2 {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .sidebar p {
+    font-size: 12px;
+    margin-bottom: 18px;
+  }
+
+  .sidebar ul li {
+    padding: 8px;
+  }
+
+  /* ========================================= */
+  /* ===== 4. CONTENIDO PRINCIPAL Y FORMULARIO ===== */
+  /* ========================================= */
+  .main-content {
+    max-width: 700px; /* Slightly narrower */
+    min-height: 400px; /* Shorter */
+    padding: 20px;
+  }
+
+  .main-content h2 {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  form {
+    gap: 12px 18px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  input, select, textarea {
+    padding: 7px 9px;
+    font-size: 13px;
+  }
+
+  textarea {
+    height: 50px;
+  }
+
+  button {
+    padding: 9px;
+    font-size: 13px;
+  }
+}
+
+/* Media Query for Smaller Screens (max-width: 1023px) */
+@media screen and (max-width: 1023px) {
+  /* ========================================= */
+  /* ===== 1. ESTILOS BASE Y GENERALES ===== */
+  /* ========================================= */
+  body {
+    font-size: 13px; /* Smaller base font size */
+  }
+
+  /* ========================================= */
+  /* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+  /* ========================================= */
+
+  /* Encabezado Principal */
+  .encabezado-principal {
+    padding: 6px 10px; /* Smaller padding */
+    flex-wrap: wrap; /* Allow wrapping */
+    gap: 10px; /* Add spacing between wrapped elements */
+  }
+
+  .logo {
+    font-size: 28px; /* Smaller logo font */
+  }
+
+  .logo-imagen {
+    width: 35px;
+    height: 35px; /* Smaller logo image */
+  }
+
+  .texto-logo {
+    margin-left: 6px;
+    font-size: 1.5rem; /* Smaller logo text */
+  }
+
+  .enlaces-navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center navigation links */
+  }
+
+  .enlaces-navegacion a {
+    font-size: 16px; /* Smaller navigation links */
+    margin: 5px 8px; /* Adjust spacing */
+  }
+
+  /* Encabezado del Panel */
+  .encabezado-panel {
+    padding: 50px 10px; /* Smaller padding */
+  }
+
+  .titulo-panel {
+    font-size: 24px; /* Smaller panel title */
+  }
+
+  .subtitulo-panel {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  .centro-administracion {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .info-usuario {
+    font-size: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .info-usuario .nombre-usuario {
+    font-size: 14px;
+  }
+
+  .info-usuario .info-version {
+    margin-left: 10px;
+  }
+
+  /* Navegación del Panel */
+  .contenedor-nav-panel {
+    padding: 0 10px;
+  }
+
+  .nav-panel {
+    padding: 0 20px; /* Smaller padding */
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: center; /* Center items */
+    border-bottom: none; /* Remove border for better appearance */
+  }
+
+  .item-nav {
+    font-size: 12px; /* Smaller nav items */
+    padding: 10px 12px;
+  }
+
+  /* ========================================= */
+  /* ===== 3. CONTENEDOR PRINCIPAL Y SIDEBAR ===== */
+  /* ========================================= */
+  .container {
+    flex-direction: column; /* Stack vertically */
+    padding: 20px 30px; /* Reduce padding */
+    gap: 20px;
+  }
+
+  .sidebar {
+    width: 100%; /* Full width */
+    min-height: 300px; /* Shorter */
+    padding: 6px auto;
+  }
+
+  .sidebar h2 {
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+
+  .sidebar p {
+    font-size: 11px;
+    margin-bottom: 15px;
+  }
+
+  .sidebar ul li {
+    padding: 6px;
+  }
+
+  /* ========================================= */
+  /* ===== 4. CONTENIDO PRINCIPAL Y FORMULARIO ===== */
+  /* ========================================= */
+  .main-content {
+    max-width: 100%; /* Full width */
+    min-height: 350px; /* Shorter */
+    padding: 15px;
+  }
+
+  .main-content h2 {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  form {
+    grid-template-columns: 1fr; /* Single column */
+    gap: 10px 15px;
+  }
+
+  .form-group label {
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+
+  input, select, textarea {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  textarea {
+    height: 40px;
+  }
+
+  button {
+    grid-column: span 1;
+    padding: 8px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Principal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/Analisis-reportes.css">
+  <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="encabezado-principal">
+  <div class="logo">
+    <div class="logo-imagen"></div>
+    <span class="texto-logo">Dalaby</span>
+  </div>
+  <nav class="enlaces-navegacion">
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+    <a href="#">Administración</a>
+  </nav>
+</header>
+
+<div class="encabezado-panel">
+  <div class="contenido-panel">
+    <div class="centro-administracion">
+      <i class="fas fa-user-tie"></i>
+      <span>Centro de Administración</span>
+    </div>
+    <h1 class="titulo-panel">Panel de Control Ejecutivo</h1>
+    <p class="subtitulo-panel">Gestiona todos los aspectos de tu empresa desde un solo lugar. Control total de operaciones, clientes y proyectos.</p>
+    <div class="info-usuario">
+      <div>
+        <span class="nombre-usuario">Habbleybdy Castrillón</span><br>
+        <span class="rol-usuario">Administradora General</span>
+      </div>
+      <div class="info-version">
+        <span class="nombre-usuario">Dashboard V2.0</span><br>
+        <span class="rol-usuario">Sistema Actualizado</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor-nav-panel">
+  <nav class="nav-panel">
+    <a href="Panel-inicio.html" class="item-nav"><i class="fas fa-home"></i> Panel Principal</a>
+    <a href="Gestion-clientes.html" class="item-nav"><i class="fas fa-users"></i> Gestión de Clientes</a>
+    <a href="equipo-tecnico.html" class="item-nav"><i class="fas fa-user-friends"></i> Equipo Técnico</a>
+    <a href="control-proyectos.html" class="item-nav"><i class="fas fa-project-diagram"></i> Control de Proyectos</a>
+    <a href="analisis-reportes.html" class="item-nav activo"><i class="fas fa-chart-bar"></i> Análisis y Reportes</a>
+    <a href="configuracion.html" class="item-nav"><i class="fas fa-cogs"></i> Configuración</a>
+  </nav>
+</div>
+
+<main class="seccion-principal">
+
+  <!-- Encabezado Reportes -->
+  <section class="contenedor-reportes-analisis">
+    <div class="encabezado-reportes-analisis-correcto">
+      <div>
+        <h2 class="titulo-seccion-reportes">Reportes y Análisis</h2>
+        <p class="subtitulo-seccion-reportes">Dashboard de métricas y rendimiento</p>
+      </div>
+      <div class="controles-reportes">
+        <div class="selector-tiempo">
+          <select id="filtro-tiempo">
+            <option value="semana">Última Semana</option>
+            <option value="mes">Último Mes</option>
+            <option value="trimestre">Último Trimestre</option>
+            <option value="ano">Último Año</option>
+          </select>
+        </div>
+        <button class="boton-exportar-datos">
+          <i class="fas fa-download"></i> Exportar Datos
+        </button>
+      </div>
+    </div>
+
+    <!-- Tarjetas de métricas -->
+    <div class="tarjetas-metricas">
+      <div class="tarjeta tarjeta-verde">
+        <div class="tarjeta-header">
+          <h3>Ingresos Mensuales</h3>
+          <span class="icono"><i class="fas fa-dollar-sign"></i></span>
+        </div>
+        <p class="valor">$125,000</p>
+        <p class="detalle positivo">+15.2% vs mes anterior</p>
+      </div>
+
+      <div class="tarjeta tarjeta-azul">
+        <div class="tarjeta-header">
+          <h3>Proyectos Completados</h3>
+          <span class="icono"><i class="fas fa-check-circle"></i></span>
+        </div>
+        <p class="valor">23</p>
+        <p class="detalle">8 en progreso, 5 planificados</p>
+      </div>
+
+      <div class="tarjeta tarjeta-morado">
+        <div class="tarjeta-header">
+          <h3>Clientes Activos</h3>
+          <span class="icono"><i class="fas fa-user"></i></span>
+        </div>
+        <p class="valor">22</p>
+        <p class="detalle">3 nuevos este mes</p>
+      </div>
+
+      <div class="tarjeta tarjeta-naranja">
+        <div class="tarjeta-header">
+          <h3>Eficiencia Promedio</h3>
+          <span class="icono"><i class="fas fa-chart-line"></i></span>
+        </div>
+        <p class="valor">94.2%</p>
+        <p class="detalle">Mejor: 98.1%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reportes -->
+  <section class="reportes">
+    <div class="tarjeta-reporte">
+      <h3>Evolución de Ingresos</h3>
+      <div class="ingreso"><span>Jun</span><span>$125,000</span></div>
+      <div class="ingreso"><span>Jul</span><span>$118,000</span></div>
+      <div class="ingreso"><span>Ago</span><span>$132,000</span></div>
+      <div class="ingreso"><span>Sep</span><span>$128,000</span></div>
+      <div class="ingreso"><span>Oct</span><span>$135,000</span></div>
+      <div class="ingreso"><span>Nov</span><span>$125,000</span></div>
+    </div>
+
+    <div class="tarjeta-reporte">
+      <h3>Satisfacción del Cliente</h3>
+      <div class="cliente">
+        <p><strong>Empresa Industrial ABC</strong></p>
+        <p>"Excelente servicio y puntualidad"</p>
+        <span class="estrella"><i class="fas fa-star"></i> 4.9</span>
+      </div>
+      <div class="cliente">
+        <p><strong>Fábrica XYZ Ltda.</strong></p>
+        <p>"Muy profesionales, recomendados"</p>
+        <span class="estrella"><i class="fas fa-star"></i> 4.8</span>
+      </div>
+      <div class="cliente">
+        <p><strong>Corporación DEF S.A.S.</strong></p>
+        <p>"Buena calidad en el trabajo"</p>
+        <span class="estrella"><i class="fas fa-star"></i> 4.7</span>
+      </div>
+      <div class="cliente">
+        <p><strong>Industrias GHI</strong></p>
+        <p>"Siempre cumplen con los tiempos"</p>
+        <span class="estrella"><i class="fas fa-star"></i> 4.9</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rendimiento Técnicos -->
+  <section class="reportes">
+    <div class="tarjeta-reporte">
+      <h3>Rendimiento de Técnicos</h3>
+      <div class="tabla-tecnicos">
+        <div class="fila encabezado">
+          <span>Técnico</span><span>Trabajos</span><span>Rating</span><span>Eficiencia</span><span>Puntualidad</span>
+        </div>
+        <div class="fila">
+          <span><div class="avatar">JP</div> Juan Pérez</span>
+          <span>120</span>
+          <span><i class="fas fa-star"></i> 4.8</span>
+          <span class="eficiencia alto">95%</span>
+          <span class="puntualidad alto">98%</span>
+        </div>
+        <div class="fila">
+          <span><div class="avatar">MC</div> María Castillo</span>
+          <span>105</span>
+          <span><i class="fas fa-star"></i> 4.7</span>
+          <span class="eficiencia medio">89%</span>
+          <span class="puntualidad alto">96%</span>
+        </div>
+        <div class="fila">
+          <span><div class="avatar">LG</div> Luis Gómez</span>
+          <span>98</span>
+          <span><i class="fas fa-star"></i> 4.6</span>
+          <span class="eficiencia medio">87%</span>
+          <span class="puntualidad medio">91%</span>
+        </div>
+        <div class="fila">
+          <span><div class="avatar">AR</div> Ana Rodríguez</span>
+          <span>110</span>
+          <span><i class="fas fa-star"></i> 4.9</span>
+          <span class="eficiencia alto">94%</span>
+          <span class="puntualidad alto">97%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Informes del Sistema -->
+  <section class="informes-sistema">
+    <div class="tarjeta-informe">
+      <h3>Informes del Sistema</h3>
+      <button class="btn-informe"><i class="fas fa-file-alt"></i> Generar Informe</button>
+    </div>
+    <div class="grid-informes">
+      <div class="informe">
+        <div class="informe-header">
+          <h3>Informe Mensual de Eficiencia</h3>
+          <span class="tag eficiencia">Eficiencia</span>
+          <span class="descargar"><i class="fas fa-download"></i></span>
+        </div>
+        <p class="fecha">2024-11-01</p>
+        <p>Promedio de eficiencia del 94.2% en todos los sistemas</p>
+        <div class="acciones"><a href="#">Ver Detalles</a> · <a href="#">Compartir</a></div>
+      </div>
+
+      <div class="informe">
+        <div class="informe-header">
+          <h3>Análisis de Ingresos Q4</h3>
+          <span class="tag finanzas">Financiero</span>
+          <span class="descargar"><i class="fas fa-download"></i></span>
+        </div>
+        <p class="fecha">2024-10-31</p>
+        <p>Crecimiento del 15.2% comparado con el trimestre anterior</p>
+        <div class="acciones"><a href="#">Ver Detalles</a> · <a href="#">Compartir</a></div>
+      </div>
+
+      <div class="informe">
+        <div class="informe-header">
+          <h3>Reporte de Satisfacción del Cliente</h3>
+          <span class="tag calidad">Calidad</span>
+          <span class="descargar"><i class="fas fa-download"></i></span>
+        </div>
+        <p class="fecha">2024-10-30</p>
+        <p>Rating promedio de 4.8/5 estrellas</p>
+        <div class="acciones"><a href="#">Ver Detalles</a> · <a href="#">Compartir</a></div>
+      </div>
+
+      <div class="informe">
+        <div class="informe-header">
+          <h3>Informe de Productividad Técnicos</h3>
+          <span class="tag rrhh">Recursos Humanos</span>
+          <span class="descargar"><i class="fas fa-download"></i></span>
+        </div>
+        <p class="fecha">2024-10-29</p>
+        <p>172 trabajos completados en octubre</p>
+        <div class="acciones"><a href="#">Ver Detalles</a> · <a href="#">Compartir</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Análisis Rápido -->
+  <section class="analisis-rapido">
+    <h2>Análisis Rápido</h2>
+    <div class="grid-analisis">
+      <div class="item">
+        <div class="icono verde"><i class="fas fa-arrow-up"></i></div>
+        <h3>Crecimiento</h3>
+        <p>Los ingresos han crecido un 15.2% este mes comparado con el anterior</p>
+      </div>
+      <div class="item">
+        <div class="icono azul"><i class="fas fa-user"></i></div>
+        <h3>Satisfacción</h3>
+        <p>Rating promedio de 4.8/5 estrellas de nuestros clientes</p>
+      </div>
+      <div class="item">
+        <div class="icono morado"><i class="fas fa-forward"></i></div>
+        <h3>Eficiencia</h3>
+        <p>Promedio de 94.2% de eficiencia en todos nuestros sistemas</p>
+      </div>
+    </div>
+  </section>
+
+
+   <footer class="pie-pagina">
+    <div class="contenedor-pie">
+        <div class="columna-pie columna-info">
+            <div class="logo">
+                <div class="logo-imagen"></div>
+                <span class="texto-logo">Dalaby</span>
+            </div>
+            <p class="slogan">Especialistas en monitoreo e instalación de sistemas de agua y lluvias para la industria. Soluciones eficientes y sostenibles para tu negocio.</p>
+        </div>
+
+        <div class="columna-pie columna-servicios">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="#">Instalación de Sistemas</a></li>
+                <li><a href="#">Mantenimiento Preventivo</a></li>
+                <li><a href="#">Reparaciones</a></li>
+                <li><a href="#">Consultoría</a></li>
+            </ul>
+        </div>
+
+        <div class="columna-pie columna-contacto">
+            <h4>Contacto</h4>
+            <ul>
+                <li><a href="#"><span>+57 (1) 234-5678</span></a></li>
+                <li><a href="#"><span>info@dalaby.com</span></a></li>
+                <li><a href="#"><span>Bogotá, Colombia</span></a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="derechos-de-autor">
+        <p>© 2024 Dalaby. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+</main>
+
+</body>
+</html>

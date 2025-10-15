@@ -1,0 +1,1472 @@
+/* ========================================= */
+/* ===== ESTILOS BASE Y GENERALES ===== */
+/* ========================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+
+/* ========================================= */
+/* ===== ENCABEZADO PRINCIPAL (NAVEGACIÓN SUPERIOR) ===== */
+/* ========================================= */
+.encabezado-principal {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    color: #2E2315;
+}
+
+.logo-imagen {
+    width: 50px;
+    height: 50px;
+    background-image: url('../imagenes/logo-removebg-preview.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.texto-logo {
+    margin-left: 10px;
+    color: #2E2315;
+    font-family: "Praise", cursive;
+}
+
+.enlaces-navegacion a {
+    text-decoration: none;
+    color: #2E2315;
+    margin: 0 15px;
+    font-size: 20px;
+    font-family: "Alegreya SC", serif;
+}
+
+
+
+
+
+
+/* ========================================= */
+/* ===== ENCABEZADO DEL PANEL DE CONTROL ===== */
+/* ========================================= */
+.encabezado-panel {
+    background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab);
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centro-administracion {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #2E2315;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.centro-administracion i {
+    margin-right: 8px;
+    color: #2E2315;
+}
+
+.titulo-panel {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 300;
+    color: #2E2315;
+    font-family: "Aclonica", sans-serif;
+}
+
+.subtitulo-panel {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #2E2315;
+}
+
+.info-usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #2E2315;
+}
+
+.info-usuario .nombre-usuario {
+    font-size: 18px;
+    font-weight: normal;
+    color: #2E2315;
+    font-family: "Russo One", sans-serif;
+}
+
+.info-usuario .rol-usuario {
+    font-style: italic;
+    color: #2E2315;
+}
+
+.info-usuario .info-version {
+    margin-left: 20px;
+}
+
+/* --- Encabezado del Panel --- */
+.encabezado-panel {
+    background-image: linear-gradient(to right, #efeae39d, #d0e7e6ab);
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centro-administracion {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: #2E2315;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.centro-administracion i {
+    margin-right: 8px;
+    color: #2E2315;
+}
+
+.titulo-panel {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 300;
+    color: #2E2315;
+    font-family: "Aclonica", sans-serif;
+}
+
+.subtitulo-panel {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #2E2315;
+}
+
+.info-usuario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #2E2315;
+}
+
+.info-usuario .nombre-usuario {
+    font-size: 18px;
+    font-weight: normal;
+    color: #2E2315;
+    font-family: "Russo One", sans-serif;
+}
+
+.info-usuario .rol-usuario {
+    font-style: italic;
+    color: #2E2315;
+}
+
+.info-usuario .info-version {
+    margin-left: 20px;
+}
+
+
+
+
+
+
+/* --- Navegación del Panel --- */
+.contenedor-nav-panel {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0 20px;
+}
+
+.nav-panel {
+    display: flex;
+    margin-left: 130px;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    color: #4a4a4a
+}
+
+.item-nav {
+    padding: 15px 20px;
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.item-nav i {
+    margin-right: 8px;
+}
+
+.item-nav.activo {
+    color: #fff;
+    background-color: #5F7D6A;
+    border-radius: 5px 5px 0 0;
+    font-weight: bold;
+}
+
+
+
+
+
+
+/* Contenedor principal del encabezado de reportes */
+.contenedor-reportes-analisis {
+    max-width: 1200px;      /* ancho máximo para no estirarse demasiado */
+    margin: 60px auto;         /* centra el bloque horizontalmente */
+    padding: 0 30px;        /* espacio lateral (izq/der) */
+}
+
+
+
+/* Encabezado de Reportes */
+.encabezado-reportes-analisis-correcto {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    margin-bottom: 20px;
+    padding: 20px 0x;
+}
+
+
+
+/* Títulos */
+.titulo-seccion-reportes {
+    font-size: 22px;
+    color: #2B2B2B;
+    margin: 0;
+}
+
+.subtitulo-seccion-reportes {
+    font-family: "Abel", sans-serif;
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0 0;
+}
+
+.controles-reportes {
+    display: flex;
+    gap: 12px; 
+    align-items: center;
+}
+
+.selector-tiempo select {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.boton-exportar-datos {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #4b6157; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.boton-exportar-datos:hover {
+    background-color: #3b4e46;
+}
+
+
+.boton-exportar-datos i {
+    font-size: 14px;
+}
+
+
+
+
+/* Contenedor de todas las tarjetas */
+.tarjetas-metricas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+/* Estilo base de las tarjetas */
+.tarjeta {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+
+/* Encabezado: título + ícono */
+.tarjeta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tarjeta-header h3 {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+/* Ícono dentro de círculo */
+.icono {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 16px;
+}
+
+
+
+/* Valores principales */
+.valor {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2B2B2B;
+    margin: 0;
+}
+
+/* Texto de detalle */
+.detalle {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
+
+.detalle.positivo {
+    color: #2ecc71;
+}
+
+
+
+/* Colores específicos */
+.tarjeta-verde .icono { background: #2ecc707c; }
+.tarjeta-azul .icono { background: #3498db8a; }
+.tarjeta-morado .icono { background: #9c59b67c; }
+.tarjeta-naranja .icono { background: #e67d227a; }
+
+
+
+
+/* Contenedor general */
+.reportes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+  margin: 20px auto;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin-top:50px;
+}
+
+/* Tarjetas principales */
+.tarjeta-reporte {
+  background-color: #ffffff;
+  border: 2px solid #E0E0E0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.tarjeta-reporte h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #2B2B2B;
+}
+
+/* Cada ingreso como tarjeta */
+.ingreso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FAFAFA;
+  border: 1px solid #EFEFEF;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.ingreso:last-child {
+  margin-bottom: 0;
+}
+
+/* Clientes */
+.cliente {
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #EFEFEF;
+  border-radius: 8px;
+  background: #FAFAFA;
+}
+
+.cliente p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.estrella {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff9900b4;
+}
+
+
+
+
+
+/* Tarjeta de técnicos */
+.tabla-tecnicos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tabla-tecnicos .fila {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fafafa;
+  font-size: 0.9rem;
+}
+
+.tabla-tecnicos .encabezado {
+  font-weight: bold;
+  background: #e6e6e6;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #4caf4f8f;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* Colores de estado */
+.eficiencia.alto,
+.puntualidad.alto {
+  color: #2e7d32ad; /* verde */
+  font-weight: 600;
+}
+
+.eficiencia.medio,
+.puntualidad.medio {
+  color: #f9a8258a; /* amarillo */
+  font-weight: 600;
+}
+
+.eficiencia.bajo,
+.puntualidad.bajo {
+  color: #c6282886; /* rojo */
+  font-weight: 600;
+}
+
+
+
+
+
+/* Sección general */
+.informes-sistema {
+ width: 100%;
+  max-width: 1160px; /* mismo ancho que la tabla de técnicos */
+  margin: 0px auto; /* centra y deja espacio */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-top: 70px;
+}
+
+ .analisis-rapido {
+ width: 100%;
+  max-width: 1160px; /* mismo ancho que la tabla de técnicos */
+  margin: 0px auto; /* centra y deja espacio */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-top: 70px;
+}
+
+.informes-sistema h2, .analisis-rapido h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.tarjeta-informe {
+  width: 100%;
+  max-width: 1120px;
+  margin: 20px auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between; /* título a la izq, botón a la der */
+  align-items: center;            /* centrado vertical */
+}
+
+.tarjeta-informe h3 {
+  margin: 0;
+}
+
+.btn-informe {
+  background: #2c5e3f;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-informe:hover { background: #2f4632; }
+
+/* Tarjetas de informes */
+.grid-informes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 15px;
+  clear: both;
+}
+
+.informe {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.informe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.informe-header h3 {
+  font-size: 1rem;
+  color: #444;
+  flex: 1;
+}
+
+.tag {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+}
+
+
+.tag.eficiencia { background: #4caf4f7c; }
+.tag.finanzas { background: #1976d275; }
+.tag.calidad { background: #9b27b085; }
+.tag.rrhh { background: #ff990077; }
+
+
+
+.descargar {
+  font-size: 1rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.fecha {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.descripcion {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.acciones {
+  margin-top: auto;
+  font-size: 0.8rem;
+  color: #1976d2;
+}
+
+.acciones a {
+  text-decoration: none;
+  color: #1976d2;
+}
+.acciones a:hover {
+  text-decoration: underline;
+}
+
+/* Análisis Rápido */
+.grid-analisis {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.item {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+}
+
+.icono {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.icono.verde { background: #4caf4f70; }
+.icono.azul { background: #1976d275; }
+.icono.morado { background: #9b27b07a; }
+
+.item h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.item p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+
+/* ========================================= */
+/* ===== 6. PIE DE PÁGINA (FOOTER) ===== */
+/* ========================================= */
+
+.pie-pagina {
+    background-color: #2c2c2c;
+    color: #f1f1f1;
+    padding: 40px 20px 20px 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+.contenedor-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-pie {
+    flex: 1;
+    min-width: 200px;
+}
+
+.columna-info .logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.columna-info .logo-imagen {
+    width: 30px;
+    height: 30px;
+    background-color: #5c8e81;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.columna-info .texto-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.columna-info .slogan {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.columna-pie h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #fff;
+    border-bottom: 2px solid #5c8e81;
+    padding-bottom: 5px;
+}
+
+.columna-pie ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.columna-pie li {
+    margin-bottom: 10px;
+}
+
+.columna-pie a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.columna-pie a:hover {
+    color: #fff;
+}
+
+.derechos-de-autor {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.derechos-de-autor p {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+
+
+/* Media Query for Laptops (1024px to 1440px) */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  /* ========================================= */
+  /* ===== 1. ESTILOS BASE Y GENERALES ===== */
+  /* ========================================= */
+  body {
+    font-size: 14px; /* Slightly smaller base font size */
+  }
+
+  /* ========================================= */
+  /* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+  /* ========================================= */
+
+  /* Encabezado Principal */
+  .encabezado-principal {
+    padding: 8px 15px; /* Reduce padding */
+  }
+
+  .logo {
+    font-size: 32px; /* Smaller logo font */
+  }
+
+  .logo-imagen {
+    width: 40px;
+    height: 40px; /* Smaller logo image */
+  }
+
+  .texto-logo {
+    margin-left: 8px;
+    font-size: 1.8rem; /* Adjust logo text size */
+  }
+
+  .enlaces-navegacion a {
+    font-size: 18px; /* Smaller navigation links */
+    margin: 0 10px; /* Reduce spacing */
+  }
+
+  /* Encabezado del Panel */
+  .encabezado-panel {
+    padding: 70px 15px; /* Reduce padding */
+  }
+
+  .titulo-panel {
+    font-size: 28px; /* Smaller panel title */
+  }
+
+  .subtitulo-panel {
+    font-size: 14px;
+  }
+
+  .centro-administracion {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .info-usuario {
+    font-size: 13px;
+    margin-top: 25px;
+  }
+
+  .info-usuario .nombre-usuario {
+    font-size: 16px;
+  }
+
+  .info-usuario .info-version {
+    margin-left: 15px;
+  }
+
+  /* Navegación del Panel */
+  .contenedor-nav-panel {
+    padding: 0 15px;
+  }
+
+  .nav-panel {
+    padding: 0 60px; /* Reduce padding */
+  }
+
+  .item-nav {
+    font-size: 13px; /* Smaller nav items */
+    padding: 12px 15px;
+  }
+
+  /* ========================================= */
+  /* ===== 3. ENCABEZADO DE REPORTES ===== */
+  /* ========================================= */
+  .contenedor-reportes-analisis {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+  }
+
+  .encabezado-reportes-analisis-correcto {
+    margin-bottom: 15px;
+    padding: 15px 0;
+  }
+
+  .titulo-seccion-reportes {
+    font-size: 20px;
+  }
+
+  .subtitulo-seccion-reportes {
+    font-size: 13px;
+  }
+
+  .controles-reportes {
+    gap: 10px;
+  }
+
+  .selector-tiempo select {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+
+  .boton-exportar-datos {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  .boton-exportar-datos i {
+    font-size: 13px;
+  }
+
+  /* ========================================= */
+  /* ===== 4. TARJETAS DE MÉTRICAS ===== */
+  /* ========================================= */
+  .tarjetas-metricas {
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .tarjeta {
+    padding: 15px;
+  }
+
+  .tarjeta-header h3 {
+    font-size: 13px;
+  }
+
+  .icono {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  .valor {
+    font-size: 20px;
+  }
+
+  .detalle {
+    font-size: 12px;
+  }
+
+  /* ========================================= */
+  /* ===== 5. REPORTES Y CLIENTES ===== */
+  /* ========================================= */
+  .reportes {
+    max-width: 1100px;
+    margin: 40px auto 15px;
+    padding: 0 15px;
+  }
+
+  .tarjeta-reporte {
+    padding: 15px;
+  }
+
+  .tarjeta-reporte h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .ingreso {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .cliente {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .estrella {
+    font-size: 13px;
+  }
+
+  /* ========================================= */
+  /* ===== 6. TABLA DE TÉCNICOS ===== */
+  /* ========================================= */
+  .tabla-tecnicos .fila {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  .avatar {
+    width: 26px;
+    height: 26px;
+    font-size: 0.7rem;
+  }
+
+  /* ========================================= */
+  /* ===== 7. INFORMES DEL SISTEMA Y ANÁLISIS RÁPIDO ===== */
+  /* ========================================= */
+  .informes-sistema, .analisis-rapido {
+    max-width: 1080px;
+    margin: 60px auto 0;
+    padding: 15px;
+  }
+
+  .informes-sistema h2, .analisis-rapido h2 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+
+  .tarjeta-informe {
+    max-width: 1040px;
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  .tarjeta-informe h3 {
+    font-size: 0.95rem;
+  }
+
+  .btn-informe {
+    padding: 8px 16px;
+    font-size: 0.95rem;
+  }
+
+  .grid-informes {
+    gap: 12px;
+  }
+
+  .informe {
+    padding: 12px;
+  }
+
+  .informe-header h3 {
+    font-size: 0.95rem;
+  }
+
+  .tag {
+    padding: 2px 8px;
+    font-size: 0.7rem;
+  }
+
+  .descargar {
+    font-size: 0.95rem;
+  }
+
+  .fecha {
+    font-size: 0.75rem;
+  }
+
+  .descripcion {
+    font-size: 0.85rem;
+  }
+
+  .acciones {
+    font-size: 0.75rem;
+  }
+
+  .grid-analisis {
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .item {
+    padding: 12px;
+  }
+
+  .item .icono {
+    width: 45px;
+    height: 45px;
+    font-size: 1.1rem;
+  }
+
+  .item h3 {
+    font-size: 0.95rem;
+  }
+
+  .item p {
+    font-size: 0.8rem;
+  }
+
+  /* ========================================= */
+  /* ===== 8. PIE DE PÁGINA (FOOTER) ===== */
+  /* ========================================= */
+  .pie-pagina {
+    padding: 30px 15px;
+    margin-top: 80px;
+  }
+
+  .contenedor-pie {
+    gap: 20px;
+    max-width: 1100px;
+  }
+
+  .columna-pie {
+    min-width: 180px;
+  }
+
+  .columna-info .texto-logo {
+    font-size: 1.3rem;
+  }
+
+  .columna-info .slogan {
+    font-size: 0.85rem;
+  }
+
+  .columna-pie h4 {
+    font-size: 1rem;
+  }
+
+  .columna-pie a {
+    font-size: 0.85rem;
+  }
+
+  .derechos-de-autor p {
+    font-size: 0.75rem;
+  }
+}
+
+/* Media Query for Smaller Screens (max-width: 1023px) */
+@media screen and (max-width: 1023px) {
+  /* ========================================= */
+  /* ===== 1. ESTILOS BASE Y GENERALES ===== */
+  /* ========================================= */
+  body {
+    font-size: 13px; /* Smaller base font size */
+  }
+
+  /* ========================================= */
+  /* ===== 2. NAVEGACIÓN Y ENCABEZADOS ===== */
+  /* ========================================= */
+
+  /* Encabezado Principal */
+  .encabezado-principal {
+    padding: 6px 10px; /* Smaller padding */
+    flex-wrap: wrap; /* Allow wrapping */
+    gap: 10px; /* Add spacing between wrapped elements */
+  }
+
+  .logo {
+    font-size: 28px; /* Smaller logo font */
+  }
+
+  .logo-imagen {
+    width: 35px;
+    height: 35px; /* Smaller logo image */
+  }
+
+  .texto-logo {
+    margin-left: 6px;
+    font-size: 1.5rem; /* Smaller logo text */
+  }
+
+  .enlaces-navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center navigation links */
+  }
+
+  .enlaces-navegacion a {
+    font-size: 16px; /* Smaller navigation links */
+    margin: 5px 8px; /* Adjust spacing */
+  }
+
+  /* Encabezado del Panel */
+  .encabezado-panel {
+    padding: 50px 10px; /* Smaller padding */
+  }
+
+  .titulo-panel {
+    font-size: 24px; /* Smaller panel title */
+  }
+
+  .subtitulo-panel {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  .centro-administracion {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .info-usuario {
+    font-size: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .info-usuario .nombre-usuario {
+    font-size: 14px;
+  }
+
+  .info-usuario .info-version {
+    margin-left: 10px;
+  }
+
+  /* Navegación del Panel */
+  .contenedor-nav-panel {
+    padding: 0 10px;
+  }
+
+  .nav-panel {
+    padding: 0 20px; /* Smaller padding */
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: center; /* Center items */
+    border-bottom: none; /* Remove border for better appearance */
+  }
+
+  .item-nav {
+    font-size: 12px; /* Smaller nav items */
+    padding: 10px 12px;
+  }
+
+  /* ========================================= */
+  /* ===== 3. ENCABEZADO DE REPORTES ===== */
+  /* ========================================= */
+  .contenedor-reportes-analisis {
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 0 15px;
+  }
+
+  .encabezado-reportes-analisis-correcto {
+    flex-direction: column; /* Stack vertically */
+    align-items: flex-start;
+    margin-bottom: 10px;
+    padding: 10px 0;
+  }
+
+  .titulo-seccion-reportes {
+    font-size: 18px;
+  }
+
+  .subtitulo-seccion-reportes {
+    font-size: 12px;
+  }
+
+  .controles-reportes {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .selector-tiempo select {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+
+  .boton-exportar-datos {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .boton-exportar-datos i {
+    font-size: 12px;
+  }
+
+  /* ========================================= */
+  /* ===== 4. TARJETAS DE MÉTRICAS ===== */
+  /* ========================================= */
+  .tarjetas-metricas {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .tarjeta {
+    padding: 10px;
+  }
+
+  .tarjeta-header h3 {
+    font-size: 12px;
+  }
+
+  .icono {
+    width: 25px;
+    height: 25px;
+    font-size: 12px;
+  }
+
+  .valor {
+    font-size: 18px;
+  }
+
+  .detalle {
+    font-size: 11px;
+  }
+
+  /* ========================================= */
+  /* ===== 5. REPORTES Y CLIENTES ===== */
+  /* ========================================= */
+  .reportes {
+    grid-template-columns: 1fr; /* Single column */
+    max-width: 100%;
+    margin: 30px auto 10px;
+    padding: 0 10px;
+  }
+
+  .tarjeta-reporte {
+    padding: 10px;
+  }
+
+  .tarjeta-reporte h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .ingreso {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .cliente {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .estrella {
+    font-size: 12px;
+  }
+
+  /* ========================================= */
+  /* ===== 6. TABLA DE TÉCNICOS ===== */
+  /* ========================================= */
+  .tabla-tecnicos .fila {
+    grid-template-columns: 1fr 1fr; /* Reduce columns */
+    gap: 5px;
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+
+  .avatar {
+    width: 24px;
+    height: 24px;
+    font-size: 0.65rem;
+  }
+
+  /* ========================================= */
+  /* ===== 7. INFORMES DEL SISTEMA Y ANÁLISIS RÁPIDO ===== */
+  /* ========================================= */
+  .informes-sistema, .analisis-rapido {
+    max-width: 100%;
+    margin: 50px auto 0;
+    padding: 10px;
+  }
+
+  .informes-sistema h2, .analisis-rapido h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .tarjeta-informe {
+    max-width: 100%;
+    padding: 10px;
+    margin: 10px auto;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tarjeta-informe h3 {
+    font-size: 0.9rem;
+  }
+
+  .btn-informe {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .grid-informes {
+    grid-template-columns: 1fr; /* Single column */
+    gap: 10px;
+  }
+
+  .informe {
+    padding: 10px;
+  }
+
+  .informe-header h3 {
+    font-size: 0.9rem;
+  }
+
+  .tag {
+    padding: 2px 8px;
+    font-size: 0.65rem;
+  }
+
+  .descargar {
+    font-size: 0.9rem;
+  }
+
+  .fecha {
+    font-size: 0.7rem;
+  }
+
+  .descripcion {
+    font-size: 0.8rem;
+  }
+
+  .acciones {
+    font-size: 0.7rem;
+  }
+
+  .grid-analisis {
+    flex-direction: column; /* Stack vertically */
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .item {
+    padding: 10px;
+  }
+
+  .item .icono {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .item h3 {
+    font-size: 0.9rem;
+  }
+
+  .item p {
+    font-size: 0.75rem;
+  }
+
+  /* ========================================= */
+  /* ===== 8. PIE DE PÁGINA (FOOTER) ===== */
+  /* ========================================= */
+  .pie-pagina {
+    padding: 20px 10px;
+    margin-top: 60px;
+  }
+
+  .contenedor-pie {
+    gap: 15px;
+    max-width: 100%;
+  }
+
+  .columna-pie {
+    min-width: 150px;
+  }
+
+  .columna-info .texto-logo {
+    font-size: 1.2rem;
+  }
+
+  .columna-info .slogan {
+    font-size: 0.8rem;
+  }
+
+  .columna-pie h4 {
+    font-size: 0.9rem;
+  }
+
+  .columna-pie a {
+    font-size: 0.8rem;
+  }
+
+  .derechos-de-autor p {
+    font-size: 0.7rem;
+  }
+}
